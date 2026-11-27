@@ -1,0 +1,1242 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>내 입맛대로 맛집</title><meta property="og:title" content="내 입맛대로 맛집 171건"><meta property="og:description" content="직접 가보고 인정한 대전·타지역 맛집">
+<style>
+:root{--bg:#fbf6ee;--fg:#221a14;--sub:#6f6258;--card:#fff;--line:#eadfd0}
+@media(prefers-color-scheme:dark){:root{--bg:#171311;--fg:#f4ece3;--sub:#b5a79b;--card:#231d1a;--line:#3a302a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",sans-serif;word-break:keep-all}
+header{background:linear-gradient(135deg,#7c2d12,#c2410c);color:#fff;padding:36px 16px 28px;text-align:center}
+header h1{margin:6px 0;font-size:clamp(28px,7vw,46px);letter-spacing:-.02em}header p{margin:0;opacity:.92}
+.wrap{max-width:1080px;margin:auto;padding:0 16px}
+.ctl{padding:16px 0 4px}input{width:100%;padding:14px 18px;font:inherit;border:2px solid var(--line);border-radius:30px;background:var(--card);color:var(--fg)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+button{font:inherit;cursor:pointer;color:inherit}.chips button,.tool button{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:6px 12px;font-size:14px}
+.chips button.on,.tool button.on{background:#c2410c;border-color:#c2410c;color:#fff}
+.tool{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:10px 0}#n{margin-left:auto;color:var(--sub);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px;padding-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:14px;padding:14px;display:flex;flex-direction:column}.card[hidden]{display:none}
+.top{display:flex;justify-content:space-between;align-items:center}.tag{font-size:13px;color:var(--sub)}.fav{border:0;background:none;font-size:24px;color:#e11d48;line-height:1}
+h3{margin:4px 0;font-size:20px}.menu{margin:0 0 6px;font-weight:700}.addr{margin:0;color:var(--sub);font-size:14px}.note{margin:6px 0 0;font-size:13px;color:#d97706}
+.btns{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:12px}.b{border:1px solid var(--line);background:none;border-radius:8px;padding:7px 10px;font-size:13px;text-decoration:none;color:inherit}.call{background:var(--c);border-color:var(--c);color:#fff}
+#empty{text-align:center;color:var(--sub);padding:40px}footer{border-top:1px solid var(--line);padding:24px 16px 40px;text-align:center;color:var(--sub);font-size:14px}
+</style></head><body>
+<header><p>직접 가보고 인정한 곳만 모았습니다</p><h1>내 입맛대로 맛집</h1><p>171건 · 전화 한 번, 지도 한 번</p></header>
+<main class="wrap"><div class="ctl"><input id="s" type="search" placeholder="상호 · 메뉴 · 동네 검색 (예: 칼국수, 둔산동)" aria-label="검색">
+<div class="chips" data-key="cat"><button class="on" data-v="">전체 171</button><button data-v="한식">🍚 한식 80</button><button data-v="양식·디저트">🍰 양식·디저트 26</button><button data-v="일식">🍣 일식 16</button><button data-v="중식">🥟 중식 18</button><button data-v="태국·베트남">🍜 태국·베트남 2</button><button data-v="멕시코·인도">🌮 멕시코·인도 3</button><button data-v="타지역">🚗 타지역 26</button></div>
+<div class="chips" data-key="gu"><button class="on" data-v="">전체 171</button><button data-v="동구">동구 14</button><button data-v="중구">중구 26</button><button data-v="서구">서구 53</button><button data-v="유성구">유성구 46</button><button data-v="대덕구">대덕구 6</button><button data-v="세종">세종 4</button><button data-v="충남">충남 10</button><button data-v="충북">충북 10</button><button data-v="전북">전북 2</button></div>
+<div class="tool"><button id="rand">🎲 오늘 뭐 먹지?</button><button id="onlyfav">♥ 찜한 곳</button><button id="share" hidden>💬 공유하기</button><span id="n">171건</span></div></div>
+<div class="grid"><article class="card" style="--c:#c2410c" data-id="1" data-cat="한식" data-gu="서구" data-q="명태촌본점명태조림,누룽지호떡서구관저동1520한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>명태촌 본점</h3><p class="menu">🐟 명태조림, 누룽지호떡</p>
+<p class="addr">대전 서구 관저동 1520</p>
+<div class="btns"><a class="b call" href="tel:042-541-9426">📞 042-541-9426</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B4%80%EC%A0%80%EB%8F%99%20%EB%AA%85%ED%83%9C%EC%B4%8C%20%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B4%80%EC%A0%80%EB%8F%99%20%EB%AA%85%ED%83%9C%EC%B4%8C%20%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="명태촌 본점
+명태조림, 누룽지호떡
+042-541-9426
+대전 서구 관저동 1520">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="2" data-cat="한식" data-gu="서구" data-q="시골양반촌누룽지삼계탕서구관저동1077한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>시골양반촌</h3><p class="menu">🐔 누룽지삼계탕</p>
+<p class="addr">대전 서구 관저동 1077</p>
+<div class="btns"><a class="b call" href="tel:0507-1409-5033">📞 0507-1409-5033</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B4%80%EC%A0%80%EB%8F%99%20%EC%8B%9C%EA%B3%A8%EC%96%91%EB%B0%98%EC%B4%8C" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B4%80%EC%A0%80%EB%8F%99%20%EC%8B%9C%EA%B3%A8%EC%96%91%EB%B0%98%EC%B4%8C" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="시골양반촌
+누룽지삼계탕
+0507-1409-5033
+대전 서구 관저동 1077">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="3" data-cat="한식" data-gu="서구" data-q="양지식당생삼겹살서구갈마동363-5한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>양지식당</h3><p class="menu">🥩 생삼겹살</p>
+<p class="addr">대전 서구 갈마동 363-5</p>
+<div class="btns"><a class="b call" href="tel:042-527-2238">📞 042-527-2238</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B0%88%EB%A7%88%EB%8F%99%20%EC%96%91%EC%A7%80%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B0%88%EB%A7%88%EB%8F%99%20%EC%96%91%EC%A7%80%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="양지식당
+생삼겹살
+042-527-2238
+대전 서구 갈마동 363-5">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="4" data-cat="한식" data-gu="유성구" data-q="유성본가누룽지삼계탕유성구구암동163-2한식">
+<div class="top"><span class="tag">🍚 한식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>유성본가</h3><p class="menu">🐔 누룽지삼계탕</p>
+<p class="addr">대전 유성구 구암동 163-2</p>
+<div class="btns"><a class="b call" href="tel:042-826-5277">📞 042-826-5277</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B5%AC%EC%95%94%EB%8F%99%20%EC%9C%A0%EC%84%B1%EB%B3%B8%EA%B0%80" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B5%AC%EC%95%94%EB%8F%99%20%EC%9C%A0%EC%84%B1%EB%B3%B8%EA%B0%80" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="유성본가
+누룽지삼계탕
+042-826-5277
+대전 유성구 구암동 163-2">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="5" data-cat="한식" data-gu="동구" data-q="원미면옥물냉면,비빔냉면(닭육수)동구비룡동557한식">
+<div class="top"><span class="tag">🍚 한식 · 동구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>원미면옥</h3><p class="menu">🍜 물냉면, 비빔냉면(닭육수)</p>
+<p class="addr">대전 동구 비룡동 557</p>
+<div class="btns"><a class="b call" href="tel:042-271-0157">📞 042-271-0157</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%B9%84%EB%A3%A1%EB%8F%99%20%EC%9B%90%EB%AF%B8%EB%A9%B4%EC%98%A5" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%B9%84%EB%A3%A1%EB%8F%99%20%EC%9B%90%EB%AF%B8%EB%A9%B4%EC%98%A5" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="원미면옥
+물냉면, 비빔냉면(닭육수)
+042-271-0157
+대전 동구 비룡동 557">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="6" data-cat="한식" data-gu="중구" data-q="맛소야청국장,냄비밥,한우중구중촌동116-7한식">
+<div class="top"><span class="tag">🍚 한식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>맛소야</h3><p class="menu">🥘 청국장, 냄비밥, 한우</p>
+<p class="addr">대전 중구 중촌동 116-7</p>
+<div class="btns"><a class="b call" href="tel:042-221-5001">📞 042-221-5001</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%A4%91%EC%B4%8C%EB%8F%99%20%EB%A7%9B%EC%86%8C%EC%95%BC" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%A4%91%EC%B4%8C%EB%8F%99%20%EB%A7%9B%EC%86%8C%EC%95%BC" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="맛소야
+청국장, 냄비밥, 한우
+042-221-5001
+대전 중구 중촌동 116-7">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="7" data-cat="한식" data-gu="유성구" data-q="산에산유황오리오리뚝배기탕유성구원촌동91-2한식">
+<div class="top"><span class="tag">🍚 한식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>산에산유황오리</h3><p class="menu">🦆 오리뚝배기탕</p>
+<p class="addr">대전 유성구 원촌동 91-2</p>
+<div class="btns"><a class="b call" href="tel:042-862-4251">📞 042-862-4251</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%9B%90%EC%B4%8C%EB%8F%99%20%EC%82%B0%EC%97%90%EC%82%B0%EC%9C%A0%ED%99%A9%EC%98%A4%EB%A6%AC" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%9B%90%EC%B4%8C%EB%8F%99%20%EC%82%B0%EC%97%90%EC%82%B0%EC%9C%A0%ED%99%A9%EC%98%A4%EB%A6%AC" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="산에산유황오리
+오리뚝배기탕
+042-862-4251
+대전 유성구 원촌동 91-2">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="8" data-cat="한식" data-gu="대덕구" data-q="통일면옥녹두빈대떡,회냉면대덕구중리동406-13한식">
+<div class="top"><span class="tag">🍚 한식 · 대덕구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>통일면옥</h3><p class="menu">🍜 녹두빈대떡, 회냉면</p>
+<p class="addr">대전 대덕구 중리동 406-13</p>
+<div class="btns"><a class="b call" href="tel:042-627-2315">📞 042-627-2315</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%A4%91%EB%A6%AC%EB%8F%99%20%ED%86%B5%EC%9D%BC%EB%A9%B4%EC%98%A5" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%A4%91%EB%A6%AC%EB%8F%99%20%ED%86%B5%EC%9D%BC%EB%A9%B4%EC%98%A5" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="통일면옥
+녹두빈대떡, 회냉면
+042-627-2315
+대전 대덕구 중리동 406-13">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="9" data-cat="한식" data-gu="중구" data-q="연아식당황태찜,계란찜중구유천2동212-2한식">
+<div class="top"><span class="tag">🍚 한식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>연아식당</h3><p class="menu">🐟 황태찜, 계란찜</p>
+<p class="addr">대전 중구 유천2동 212-2</p>
+<div class="btns"><a class="b call" href="tel:042-583-8956">📞 042-583-8956</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%9C%A0%EC%B2%9C2%EB%8F%99%20%EC%97%B0%EC%95%84%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%9C%A0%EC%B2%9C2%EB%8F%99%20%EC%97%B0%EC%95%84%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="연아식당
+황태찜, 계란찜
+042-583-8956
+대전 중구 유천2동 212-2">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="10" data-cat="한식" data-gu="유성구" data-q="태백식당물닭갈비유성구지족동898-1한식">
+<div class="top"><span class="tag">🍚 한식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>태백식당</h3><p class="menu">🐔 물닭갈비</p>
+<p class="addr">대전 유성구 지족동 898-1</p>
+<div class="btns"><a class="b call" href="tel:042-825-6005">📞 042-825-6005</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%A7%80%EC%A1%B1%EB%8F%99%20%ED%83%9C%EB%B0%B1%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%A7%80%EC%A1%B1%EB%8F%99%20%ED%83%9C%EB%B0%B1%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="태백식당
+물닭갈비
+042-825-6005
+대전 유성구 지족동 898-1">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="11" data-cat="한식" data-gu="중구" data-q="서울북어북어탕,북어찜중구중촌동401-15한식">
+<div class="top"><span class="tag">🍚 한식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>서울북어</h3><p class="menu">🐟 북어탕, 북어찜</p>
+<p class="addr">대전 중구 중촌동 401-15</p>
+<div class="btns"><a class="b call" href="tel:042-253-1374">📞 042-253-1374</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%A4%91%EC%B4%8C%EB%8F%99%20%EC%84%9C%EC%9A%B8%EB%B6%81%EC%96%B4" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%A4%91%EC%B4%8C%EB%8F%99%20%EC%84%9C%EC%9A%B8%EB%B6%81%EC%96%B4" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="서울북어
+북어탕, 북어찜
+042-253-1374
+대전 중구 중촌동 401-15">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="12" data-cat="한식" data-gu="유성구" data-q="닭터닭한마리백숙,칼국수유성구자운동36-2한식">
+<div class="top"><span class="tag">🍚 한식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>닭터</h3><p class="menu">🐔 닭한마리백숙, 칼국수</p>
+<p class="addr">대전 유성구 자운동 36-2</p>
+<div class="btns"><a class="b call" href="tel:042-822-7305">📞 042-822-7305</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%9E%90%EC%9A%B4%EB%8F%99%20%EB%8B%AD%ED%84%B0" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%9E%90%EC%9A%B4%EB%8F%99%20%EB%8B%AD%ED%84%B0" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="닭터
+닭한마리백숙, 칼국수
+042-822-7305
+대전 유성구 자운동 36-2">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="13" data-cat="한식" data-gu="중구" data-q="반찬식당보리밥,파전중구대사동198-56한식">
+<div class="top"><span class="tag">🍚 한식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>반찬식당</h3><p class="menu">🍚 보리밥, 파전</p>
+<p class="addr">대전 중구 대사동 198-56</p>
+<div class="btns"><a class="b call" href="tel:042-253-2794">📞 042-253-2794</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%8C%80%EC%82%AC%EB%8F%99%20%EB%B0%98%EC%B0%AC%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%8C%80%EC%82%AC%EB%8F%99%20%EB%B0%98%EC%B0%AC%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="반찬식당
+보리밥, 파전
+042-253-2794
+대전 중구 대사동 198-56">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="14" data-cat="한식" data-gu="서구" data-q="영동올갱이해장국올갱이해장국서구둔산동1318한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>영동올갱이해장국</h3><p class="menu">🐚 올갱이해장국</p>
+<p class="addr">대전 서구 둔산동 1318</p>
+<div class="btns"><a class="b call" href="tel:042-482-0643">📞 042-482-0643</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EC%98%81%EB%8F%99%EC%98%AC%EA%B0%B1%EC%9D%B4%ED%95%B4%EC%9E%A5%EA%B5%AD" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EC%98%81%EB%8F%99%EC%98%AC%EA%B0%B1%EC%9D%B4%ED%95%B4%EC%9E%A5%EA%B5%AD" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="영동올갱이해장국
+올갱이해장국
+042-482-0643
+대전 서구 둔산동 1318">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="15" data-cat="한식" data-gu="동구" data-q="명숙황간올갱이올갱이해장국동구용전동168-3한식">
+<div class="top"><span class="tag">🍚 한식 · 동구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>명숙황간올갱이</h3><p class="menu">🐚 올갱이해장국</p>
+<p class="addr">대전 동구 용전동 168-3</p>
+<div class="btns"><a class="b call" href="tel:042-623-0120">📞 042-623-0120</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%9A%A9%EC%A0%84%EB%8F%99%20%EB%AA%85%EC%88%99%ED%99%A9%EA%B0%84%EC%98%AC%EA%B0%B1%EC%9D%B4" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%9A%A9%EC%A0%84%EB%8F%99%20%EB%AA%85%EC%88%99%ED%99%A9%EA%B0%84%EC%98%AC%EA%B0%B1%EC%9D%B4" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="명숙황간올갱이
+올갱이해장국
+042-623-0120
+대전 동구 용전동 168-3">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="16" data-cat="한식" data-gu="서구" data-q="칼만사낙지볶음,칼국수서구둔산1동1396한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>칼만사</h3><p class="menu">🦑 낙지볶음, 칼국수</p>
+<p class="addr">대전 서구 둔산1동 1396</p>
+<div class="btns"><a class="b call" href="tel:042-477-8254">📞 042-477-8254</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B01%EB%8F%99%20%EC%B9%BC%EB%A7%8C%EC%82%AC" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B01%EB%8F%99%20%EC%B9%BC%EB%A7%8C%EC%82%AC" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="칼만사
+낙지볶음, 칼국수
+042-477-8254
+대전 서구 둔산1동 1396">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="17" data-cat="한식" data-gu="중구" data-q="한밭칼국수두부탕,칼국수,볶음밥중구은행동22-1한식">
+<div class="top"><span class="tag">🍚 한식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>한밭칼국수</h3><p class="menu">🥘 두부탕, 칼국수, 볶음밥</p>
+<p class="addr">대전 중구 은행동 22-1</p>
+<div class="btns"><a class="b call" href="tel:042-254-8350">📞 042-254-8350</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%9D%80%ED%96%89%EB%8F%99%20%ED%95%9C%EB%B0%AD%EC%B9%BC%EA%B5%AD%EC%88%98" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%9D%80%ED%96%89%EB%8F%99%20%ED%95%9C%EB%B0%AD%EC%B9%BC%EA%B5%AD%EC%88%98" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="한밭칼국수
+두부탕, 칼국수, 볶음밥
+042-254-8350
+대전 중구 은행동 22-1">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="18" data-cat="한식" data-gu="유성구" data-q="알밤가든동충하초약오리유성구구암동429-38한식">
+<div class="top"><span class="tag">🍚 한식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>알밤가든</h3><p class="menu">🦆 동충하초약오리</p>
+<p class="addr">대전 유성구 구암동 429-38</p>
+<div class="btns"><a class="b call" href="tel:042-822-3523">📞 042-822-3523</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B5%AC%EC%95%94%EB%8F%99%20%EC%95%8C%EB%B0%A4%EA%B0%80%EB%93%A0" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B5%AC%EC%95%94%EB%8F%99%20%EC%95%8C%EB%B0%A4%EA%B0%80%EB%93%A0" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="알밤가든
+동충하초약오리
+042-822-3523
+대전 유성구 구암동 429-38">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="19" data-cat="한식" data-gu="대덕구" data-q="보성식당청국장게장백반대덕구석봉동411-7한식">
+<div class="top"><span class="tag">🍚 한식 · 대덕구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>보성식당</h3><p class="menu">🦀 청국장게장백반</p>
+<p class="addr">대전 대덕구 석봉동 411-7</p>
+<div class="btns"><a class="b call" href="tel:042-932-7494">📞 042-932-7494</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%84%9D%EB%B4%89%EB%8F%99%20%EB%B3%B4%EC%84%B1%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%84%9D%EB%B4%89%EB%8F%99%20%EB%B3%B4%EC%84%B1%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="보성식당
+청국장게장백반
+042-932-7494
+대전 대덕구 석봉동 411-7">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="20" data-cat="한식" data-gu="서구" data-q="제주갈치마당갈치조림,고등어조림서구둔산2동1208한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>제주갈치마당</h3><p class="menu">🐟 갈치조림, 고등어조림</p>
+<p class="addr">대전 서구 둔산2동 1208</p>
+<div class="btns"><a class="b call" href="tel:042-487-3979">📞 042-487-3979</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B02%EB%8F%99%20%EC%A0%9C%EC%A3%BC%EA%B0%88%EC%B9%98%EB%A7%88%EB%8B%B9" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B02%EB%8F%99%20%EC%A0%9C%EC%A3%BC%EA%B0%88%EC%B9%98%EB%A7%88%EB%8B%B9" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="제주갈치마당
+갈치조림, 고등어조림
+042-487-3979
+대전 서구 둔산2동 1208">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="21" data-cat="한식" data-gu="중구" data-q="소나무집오징어칼국수,두부부침중구대흥동2-7한식">
+<div class="top"><span class="tag">🍚 한식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>소나무집</h3><p class="menu">🦑 오징어칼국수, 두부부침</p>
+<p class="addr">대전 중구 대흥동 2-7</p>
+<div class="btns"><a class="b call" href="tel:042-256-1464">📞 042-256-1464</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%8C%80%ED%9D%A5%EB%8F%99%20%EC%86%8C%EB%82%98%EB%AC%B4%EC%A7%91" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%8C%80%ED%9D%A5%EB%8F%99%20%EC%86%8C%EB%82%98%EB%AC%B4%EC%A7%91" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="소나무집
+오징어칼국수, 두부부침
+042-256-1464
+대전 중구 대흥동 2-7">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="22" data-cat="한식" data-gu="동구" data-q="박가네등갈비석쇠구이,양푼갈비찜동구가양동419-3한식">
+<div class="top"><span class="tag">🍚 한식 · 동구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>박가네</h3><p class="menu">🍖 등갈비석쇠구이, 양푼갈비찜</p>
+<p class="addr">대전 동구 가양동 419-3</p>
+<div class="btns"><a class="b call" href="tel:042-621-6219">📞 042-621-6219</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B0%80%EC%96%91%EB%8F%99%20%EB%B0%95%EA%B0%80%EB%84%A4" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B0%80%EC%96%91%EB%8F%99%20%EB%B0%95%EA%B0%80%EB%84%A4" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="박가네
+등갈비석쇠구이, 양푼갈비찜
+042-621-6219
+대전 동구 가양동 419-3">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="23" data-cat="한식" data-gu="유성구" data-q="정선산들곤드레밥돌솥곤드레밥유성구반석동644-9한식">
+<div class="top"><span class="tag">🍚 한식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>정선산들곤드레밥</h3><p class="menu">🍚 돌솥곤드레밥</p>
+<p class="addr">대전 유성구 반석동 644-9</p>
+<div class="btns"><a class="b call" href="tel:042-822-3661">📞 042-822-3661</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%B0%98%EC%84%9D%EB%8F%99%20%EC%A0%95%EC%84%A0%EC%82%B0%EB%93%A4%EA%B3%A4%EB%93%9C%EB%A0%88%EB%B0%A5" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%B0%98%EC%84%9D%EB%8F%99%20%EC%A0%95%EC%84%A0%EC%82%B0%EB%93%A4%EA%B3%A4%EB%93%9C%EB%A0%88%EB%B0%A5" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="정선산들곤드레밥
+돌솥곤드레밥
+042-822-3661
+대전 유성구 반석동 644-9">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="24" data-cat="한식" data-gu="중구" data-q="별뜨는집고등어조림중구대사동69-24한식">
+<div class="top"><span class="tag">🍚 한식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>별뜨는집</h3><p class="menu">🐟 고등어조림</p>
+<p class="addr">대전 중구 대사동 69-24</p>
+<div class="btns"><a class="b call" href="tel:042-222-3838">📞 042-222-3838</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%8C%80%EC%82%AC%EB%8F%99%20%EB%B3%84%EB%9C%A8%EB%8A%94%EC%A7%91" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%8C%80%EC%82%AC%EB%8F%99%20%EB%B3%84%EB%9C%A8%EB%8A%94%EC%A7%91" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="별뜨는집
+고등어조림
+042-222-3838
+대전 중구 대사동 69-24">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="25" data-cat="한식" data-gu="유성구" data-q="양사싯골청국장+제육볶음유성구방현동산8한식">
+<div class="top"><span class="tag">🍚 한식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>양사싯골</h3><p class="menu">🥘 청국장+제육볶음</p>
+<p class="addr">대전 유성구 방현동 산8</p>
+<div class="btns"><a class="b call" href="tel:042-861-7912">📞 042-861-7912</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%B0%A9%ED%98%84%EB%8F%99%20%EC%96%91%EC%82%AC%EC%8B%AF%EA%B3%A8" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%B0%A9%ED%98%84%EB%8F%99%20%EC%96%91%EC%82%AC%EC%8B%AF%EA%B3%A8" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="양사싯골
+청국장+제육볶음
+042-861-7912
+대전 유성구 방현동 산8">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="26" data-cat="한식" data-gu="서구" data-q="행복한분식손수제비,잔치국수,김밥서구둔산3동1912한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>행복한 분식</h3><p class="menu">🍜 손수제비, 잔치국수, 김밥</p>
+<p class="addr">대전 서구 둔산3동 1912</p>
+<div class="btns"><a class="b call" href="tel:042-484-2080">📞 042-484-2080</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B03%EB%8F%99%20%ED%96%89%EB%B3%B5%ED%95%9C%20%EB%B6%84%EC%8B%9D" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B03%EB%8F%99%20%ED%96%89%EB%B3%B5%ED%95%9C%20%EB%B6%84%EC%8B%9D" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="행복한 분식
+손수제비, 잔치국수, 김밥
+042-484-2080
+대전 서구 둔산3동 1912">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="27" data-cat="한식" data-gu="중구" data-q="현대식당닭도리탕중구대흥동224한식">
+<div class="top"><span class="tag">🍚 한식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>현대식당</h3><p class="menu">🐔 닭도리탕</p>
+<p class="addr">대전 중구 대흥동 224</p>
+<div class="btns"><a class="b call" href="tel:042-223-8922">📞 042-223-8922</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%8C%80%ED%9D%A5%EB%8F%99%20%ED%98%84%EB%8C%80%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%8C%80%ED%9D%A5%EB%8F%99%20%ED%98%84%EB%8C%80%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="현대식당
+닭도리탕
+042-223-8922
+대전 중구 대흥동 224">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="28" data-cat="한식" data-gu="중구" data-q="감자바위골해물칼제비,감자전중구문창동366-12한식">
+<div class="top"><span class="tag">🍚 한식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>감자바위골</h3><p class="menu">🍜 해물칼제비, 감자전</p>
+<p class="addr">대전 중구 문창동 366-12</p>
+<div class="btns"><a class="b call" href="tel:042-283-1311">📞 042-283-1311</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%AC%B8%EC%B0%BD%EB%8F%99%20%EA%B0%90%EC%9E%90%EB%B0%94%EC%9C%84%EA%B3%A8" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%AC%B8%EC%B0%BD%EB%8F%99%20%EA%B0%90%EC%9E%90%EB%B0%94%EC%9C%84%EA%B3%A8" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="감자바위골
+해물칼제비, 감자전
+042-283-1311
+대전 중구 문창동 366-12">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="29" data-cat="한식" data-gu="유성구" data-q="일당감자탕뼈다귀탕,감자탕유성구봉명동443-22한식">
+<div class="top"><span class="tag">🍚 한식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>일당감자탕</h3><p class="menu">🥘 뼈다귀탕, 감자탕</p>
+<p class="addr">대전 유성구 봉명동 443-22</p>
+<div class="btns"><a class="b call" href="tel:042-822-9883">📞 042-822-9883</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%B4%89%EB%AA%85%EB%8F%99%20%EC%9D%BC%EB%8B%B9%EA%B0%90%EC%9E%90%ED%83%95" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%B4%89%EB%AA%85%EB%8F%99%20%EC%9D%BC%EB%8B%B9%EA%B0%90%EC%9E%90%ED%83%95" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="일당감자탕
+뼈다귀탕, 감자탕
+042-822-9883
+대전 유성구 봉명동 443-22">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="30" data-cat="한식" data-gu="중구" data-q="광천식당두부두루치기,오징어두루치기중구선화동52-2한식">
+<div class="top"><span class="tag">🍚 한식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>광천식당</h3><p class="menu">🥘 두부두루치기, 오징어두루치기</p>
+<p class="addr">대전 중구 선화동 52-2</p>
+<div class="btns"><a class="b call" href="tel:042-226-4751">📞 042-226-4751</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%84%A0%ED%99%94%EB%8F%99%20%EA%B4%91%EC%B2%9C%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%84%A0%ED%99%94%EB%8F%99%20%EA%B4%91%EC%B2%9C%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="광천식당
+두부두루치기, 오징어두루치기
+042-226-4751
+대전 중구 선화동 52-2">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="31" data-cat="한식" data-gu="유성구" data-q="전통콩나물밥콩나물밥유성구봉명동554-1한식">
+<div class="top"><span class="tag">🍚 한식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>전통콩나물밥</h3><p class="menu">🍚 콩나물밥</p>
+<p class="addr">대전 유성구 봉명동 554-1</p>
+<div class="btns"><a class="b call" href="tel:042-822-9886">📞 042-822-9886</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%B4%89%EB%AA%85%EB%8F%99%20%EC%A0%84%ED%86%B5%EC%BD%A9%EB%82%98%EB%AC%BC%EB%B0%A5" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%B4%89%EB%AA%85%EB%8F%99%20%EC%A0%84%ED%86%B5%EC%BD%A9%EB%82%98%EB%AC%BC%EB%B0%A5" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="전통콩나물밥
+콩나물밥
+042-822-9886
+대전 유성구 봉명동 554-1">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="32" data-cat="한식" data-gu="중구" data-q="진로집두부두루치기,두부전중구대흥동314-1한식">
+<div class="top"><span class="tag">🍚 한식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>진로집</h3><p class="menu">🥘 두부두루치기, 두부전</p>
+<p class="addr">대전 중구 대흥동 314-1</p>
+<div class="btns"><a class="b call" href="tel:042-226-0914">📞 042-226-0914</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%8C%80%ED%9D%A5%EB%8F%99%20%EC%A7%84%EB%A1%9C%EC%A7%91" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%8C%80%ED%9D%A5%EB%8F%99%20%EC%A7%84%EB%A1%9C%EC%A7%91" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="진로집
+두부두루치기, 두부전
+042-226-0914
+대전 중구 대흥동 314-1">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="33" data-cat="한식" data-gu="서구" data-q="오가네대구왕뽈떼기뽈찜,뽈탕,뽈지리서구갈마동338-3한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>오가네대구왕뽈떼기</h3><p class="menu">🥘 뽈찜, 뽈탕, 뽈지리</p>
+<p class="addr">대전 서구 갈마동 338-3</p>
+<div class="btns"><a class="b call" href="tel:042-526-3007">📞 042-526-3007</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B0%88%EB%A7%88%EB%8F%99%20%EC%98%A4%EA%B0%80%EB%84%A4%EB%8C%80%EA%B5%AC%EC%99%95%EB%BD%88%EB%96%BC%EA%B8%B0" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B0%88%EB%A7%88%EB%8F%99%20%EC%98%A4%EA%B0%80%EB%84%A4%EB%8C%80%EA%B5%AC%EC%99%95%EB%BD%88%EB%96%BC%EA%B8%B0" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="오가네대구왕뽈떼기
+뽈찜, 뽈탕, 뽈지리
+042-526-3007
+대전 서구 갈마동 338-3">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="34" data-cat="한식" data-gu="동구" data-q="경동오징어국수오징어국수동구성남동200342한식">
+<div class="top"><span class="tag">🍚 한식 · 동구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>경동 오징어국수</h3><p class="menu">🦑 오징어국수</p>
+<p class="addr">대전 동구 성남동 200342</p>
+<div class="btns"><a class="b call" href="tel:042-626-5707">📞 042-626-5707</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%84%B1%EB%82%A8%EB%8F%99%20%EA%B2%BD%EB%8F%99%20%EC%98%A4%EC%A7%95%EC%96%B4%EA%B5%AD%EC%88%98" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%84%B1%EB%82%A8%EB%8F%99%20%EA%B2%BD%EB%8F%99%20%EC%98%A4%EC%A7%95%EC%96%B4%EA%B5%AD%EC%88%98" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="경동 오징어국수
+오징어국수
+042-626-5707
+대전 동구 성남동 200342">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="35" data-cat="한식" data-gu="서구" data-q="신도칼국수사골칼국수서구월평동29-3한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>신도칼국수</h3><p class="menu">🍜 사골칼국수</p>
+<p class="addr">대전 서구 월평동 29-3</p>
+<div class="btns"><a class="b call" href="tel:042-536-6799">📞 042-536-6799</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%9B%94%ED%8F%89%EB%8F%99%20%EC%8B%A0%EB%8F%84%EC%B9%BC%EA%B5%AD%EC%88%98" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%9B%94%ED%8F%89%EB%8F%99%20%EC%8B%A0%EB%8F%84%EC%B9%BC%EA%B5%AD%EC%88%98" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="신도칼국수
+사골칼국수
+042-536-6799
+대전 서구 월평동 29-3">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="36" data-cat="한식" data-gu="중구" data-q="황소집고추장목살양념구이중구대흥동138-2한식">
+<div class="top"><span class="tag">🍚 한식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>황소집</h3><p class="menu">🥩 고추장목살양념구이</p>
+<p class="addr">대전 중구 대흥동 138-2</p>
+<div class="btns"><a class="b call" href="tel:0507-1406-7923">📞 0507-1406-7923</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%8C%80%ED%9D%A5%EB%8F%99%20%ED%99%A9%EC%86%8C%EC%A7%91" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%8C%80%ED%9D%A5%EB%8F%99%20%ED%99%A9%EC%86%8C%EC%A7%91" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="황소집
+고추장목살양념구이
+0507-1406-7923
+대전 중구 대흥동 138-2">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="37" data-cat="한식" data-gu="서구" data-q="오한순수제비민물새우손수제비서구갈마동266-1한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>오한순수제비</h3><p class="menu">🍜 민물새우손수제비</p>
+<p class="addr">대전 서구 갈마동 266-1</p>
+<div class="btns"><a class="b call" href="tel:042-301-3484">📞 042-301-3484</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B0%88%EB%A7%88%EB%8F%99%20%EC%98%A4%ED%95%9C%EC%88%9C%EC%88%98%EC%A0%9C%EB%B9%84" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B0%88%EB%A7%88%EB%8F%99%20%EC%98%A4%ED%95%9C%EC%88%9C%EC%88%98%EC%A0%9C%EB%B9%84" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="오한순수제비
+민물새우손수제비
+042-301-3484
+대전 서구 갈마동 266-1">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="38" data-cat="한식" data-gu="서구" data-q="전복만세전복삼계탕,전복죽서구만년동380수정빌딩2층한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>전복만세</h3><p class="menu">🐔 전복삼계탕, 전복죽</p>
+<p class="addr">대전 서구 만년동 380 수정빌딩 2층</p>
+<div class="btns"><a class="b call" href="tel:042-487-2829">📞 042-487-2829</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%A7%8C%EB%85%84%EB%8F%99%20%EC%A0%84%EB%B3%B5%EB%A7%8C%EC%84%B8" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%A7%8C%EB%85%84%EB%8F%99%20%EC%A0%84%EB%B3%B5%EB%A7%8C%EC%84%B8" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="전복만세
+전복삼계탕, 전복죽
+042-487-2829
+대전 서구 만년동 380 수정빌딩 2층">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="39" data-cat="한식" data-gu="동구" data-q="알바우갈비김치찌개갈비김치찌개+뚝배기밥동구천동117-8한식">
+<div class="top"><span class="tag">🍚 한식 · 동구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>알바우갈비김치찌개</h3><p class="menu">🥘 갈비김치찌개+뚝배기밥</p>
+<p class="addr">대전 동구 천동 117-8</p>
+<div class="btns"><a class="b call" href="tel:042-483-3003">📞 042-483-3003</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%B2%9C%EB%8F%99%20%EC%95%8C%EB%B0%94%EC%9A%B0%EA%B0%88%EB%B9%84%EA%B9%80%EC%B9%98%EC%B0%8C%EA%B0%9C" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%B2%9C%EB%8F%99%20%EC%95%8C%EB%B0%94%EC%9A%B0%EA%B0%88%EB%B9%84%EA%B9%80%EC%B9%98%EC%B0%8C%EA%B0%9C" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="알바우갈비김치찌개
+갈비김치찌개+뚝배기밥
+042-483-3003
+대전 동구 천동 117-8">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="40" data-cat="한식" data-gu="유성구" data-q="1984그수육칼국수옛날칼국수,보리새우부추전유성구원신흥동539-7한식">
+<div class="top"><span class="tag">🍚 한식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>1984그수육칼국수</h3><p class="menu">🍜 옛날칼국수, 보리새우부추전</p>
+<p class="addr">대전 유성구 원신흥동 539-7</p>
+<div class="btns"><a class="b call" href="tel:042-822-4047">📞 042-822-4047</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%9B%90%EC%8B%A0%ED%9D%A5%EB%8F%99%201984%EA%B7%B8%EC%88%98%EC%9C%A1%EC%B9%BC%EA%B5%AD%EC%88%98" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%9B%90%EC%8B%A0%ED%9D%A5%EB%8F%99%201984%EA%B7%B8%EC%88%98%EC%9C%A1%EC%B9%BC%EA%B5%AD%EC%88%98" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="1984그수육칼국수
+옛날칼국수, 보리새우부추전
+042-822-4047
+대전 유성구 원신흥동 539-7">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="41" data-cat="한식" data-gu="서구" data-q="온유네닭매운탕닭매운탕서구둔산3동2115한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>온유네 닭매운탕</h3><p class="menu">🐔 닭매운탕</p>
+<p class="addr">대전 서구 둔산3동 2115</p>
+<div class="btns"><a class="b call" href="tel:042-255-9585">📞 042-255-9585</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B03%EB%8F%99%20%EC%98%A8%EC%9C%A0%EB%84%A4%20%EB%8B%AD%EB%A7%A4%EC%9A%B4%ED%83%95" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B03%EB%8F%99%20%EC%98%A8%EC%9C%A0%EB%84%A4%20%EB%8B%AD%EB%A7%A4%EC%9A%B4%ED%83%95" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="온유네 닭매운탕
+닭매운탕
+042-255-9585
+대전 서구 둔산3동 2115">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="42" data-cat="한식" data-gu="동구" data-q="넘치는국수한그릇잔치국수,어묵국수,비빔국수동구가오동476한식">
+<div class="top"><span class="tag">🍚 한식 · 동구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>넘치는국수한그릇</h3><p class="menu">🍜 잔치국수, 어묵국수, 비빔국수</p>
+<p class="addr">대전 동구 가오동 476</p>
+<div class="btns"><a class="b call" href="tel:042-284-7888">📞 042-284-7888</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B0%80%EC%98%A4%EB%8F%99%20%EB%84%98%EC%B9%98%EB%8A%94%EA%B5%AD%EC%88%98%ED%95%9C%EA%B7%B8%EB%A6%87" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B0%80%EC%98%A4%EB%8F%99%20%EB%84%98%EC%B9%98%EB%8A%94%EA%B5%AD%EC%88%98%ED%95%9C%EA%B7%B8%EB%A6%87" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="넘치는국수한그릇
+잔치국수, 어묵국수, 비빔국수
+042-284-7888
+대전 동구 가오동 476">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="43" data-cat="한식" data-gu="서구" data-q="옥수숯불구이숯불구이,손칼국수서구변동73-34한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>옥수숯불구이</h3><p class="menu">🍖 숯불구이, 손칼국수</p>
+<p class="addr">대전 서구 변동 73-34</p>
+<div class="btns"><a class="b call" href="tel:0507-1404-8348">📞 0507-1404-8348</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%B3%80%EB%8F%99%20%EC%98%A5%EC%88%98%EC%88%AF%EB%B6%88%EA%B5%AC%EC%9D%B4" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%B3%80%EB%8F%99%20%EC%98%A5%EC%88%98%EC%88%AF%EB%B6%88%EA%B5%AC%EC%9D%B4" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="옥수숯불구이
+숯불구이, 손칼국수
+0507-1404-8348
+대전 서구 변동 73-34">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="44" data-cat="한식" data-gu="서구" data-q="내고향강원도메밀비빔막국수,수육,만두서구둔산동1969한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>내고향강원도</h3><p class="menu">🍜 메밀비빔막국수, 수육, 만두</p>
+<p class="addr">대전 서구 둔산동 1969</p>
+<div class="btns"><a class="b call" href="tel:042-489-3484">📞 042-489-3484</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EB%82%B4%EA%B3%A0%ED%96%A5%EA%B0%95%EC%9B%90%EB%8F%84" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EB%82%B4%EA%B3%A0%ED%96%A5%EA%B0%95%EC%9B%90%EB%8F%84" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="내고향강원도
+메밀비빔막국수, 수육, 만두
+042-489-3484
+대전 서구 둔산동 1969">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="45" data-cat="한식" data-gu="서구" data-q="만년애한우방치찜서구만년동306한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>만년애한우</h3><p class="menu">🥩 방치찜</p>
+<p class="addr">대전 서구 만년동 306</p>
+<div class="btns"><a class="b call" href="tel:042-485-1292">📞 042-485-1292</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%A7%8C%EB%85%84%EB%8F%99%20%EB%A7%8C%EB%85%84%EC%95%A0%ED%95%9C%EC%9A%B0" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%A7%8C%EB%85%84%EB%8F%99%20%EB%A7%8C%EB%85%84%EC%95%A0%ED%95%9C%EC%9A%B0" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="만년애한우
+방치찜
+042-485-1292
+대전 서구 만년동 306">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="46" data-cat="한식" data-gu="서구" data-q="대성콩국수콩국수,비빔국수,계란말이서구도마동67-36한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>대성콩국수</h3><p class="menu">🍜 콩국수, 비빔국수, 계란말이</p>
+<p class="addr">대전 서구 도마동 67-36</p>
+<div class="btns"><a class="b call" href="tel:042-533-4586">📞 042-533-4586</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%8F%84%EB%A7%88%EB%8F%99%20%EB%8C%80%EC%84%B1%EC%BD%A9%EA%B5%AD%EC%88%98" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%8F%84%EB%A7%88%EB%8F%99%20%EB%8C%80%EC%84%B1%EC%BD%A9%EA%B5%AD%EC%88%98" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="대성콩국수
+콩국수, 비빔국수, 계란말이
+042-533-4586
+대전 서구 도마동 67-36">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="47" data-cat="한식" data-gu="중구" data-q="농민순대순대,국밥중구부사동89-8한식">
+<div class="top"><span class="tag">🍚 한식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>농민순대</h3><p class="menu">🍚 순대, 국밥</p>
+<p class="addr">대전 중구 부사동 89-8</p>
+<div class="btns"><a class="b call" href="tel:042-256-1191">📞 042-256-1191</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%B6%80%EC%82%AC%EB%8F%99%20%EB%86%8D%EB%AF%BC%EC%88%9C%EB%8C%80" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%B6%80%EC%82%AC%EB%8F%99%20%EB%86%8D%EB%AF%BC%EC%88%9C%EB%8C%80" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="농민순대
+순대, 국밥
+042-256-1191
+대전 중구 부사동 89-8">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="48" data-cat="한식" data-gu="유성구" data-q="살구나무한정식한정식,보리굴비정식유성구궁동490-2한식">
+<div class="top"><span class="tag">🍚 한식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>살구나무한정식</h3><p class="menu">🍚 한정식, 보리굴비정식</p>
+<p class="addr">대전 유성구 궁동 490-2</p>
+<div class="btns"><a class="b call" href="tel:010-6738-9600">📞 010-6738-9600</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B6%81%EB%8F%99%20%EC%82%B4%EA%B5%AC%EB%82%98%EB%AC%B4%ED%95%9C%EC%A0%95%EC%8B%9D" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B6%81%EB%8F%99%20%EC%82%B4%EA%B5%AC%EB%82%98%EB%AC%B4%ED%95%9C%EC%A0%95%EC%8B%9D" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="살구나무한정식
+한정식, 보리굴비정식
+010-6738-9600
+대전 유성구 궁동 490-2">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="49" data-cat="한식" data-gu="중구" data-q="정직한하누한우,냄비밥+청국장중구부사동129-82층,3층한식">
+<div class="top"><span class="tag">🍚 한식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>정직한하누</h3><p class="menu">🥩 한우, 냄비밥+청국장</p>
+<p class="addr">대전 중구 부사동 129-8 2층,3층</p>
+<div class="btns"><a class="b call" href="tel:042-222-9255">📞 042-222-9255</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%B6%80%EC%82%AC%EB%8F%99%20%EC%A0%95%EC%A7%81%ED%95%9C%ED%95%98%EB%88%84" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%B6%80%EC%82%AC%EB%8F%99%20%EC%A0%95%EC%A7%81%ED%95%9C%ED%95%98%EB%88%84" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="정직한하누
+한우, 냄비밥+청국장
+042-222-9255
+대전 중구 부사동 129-8 2층,3층">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="50" data-cat="한식" data-gu="서구" data-q="우리집삼식이무침,매운탕서구둔산2동1185한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>우리집</h3><p class="menu">🐟 삼식이무침, 매운탕</p>
+<p class="addr">대전 서구 둔산2동 1185</p>
+<div class="btns"><a class="b call" href="tel:042-483-8889">📞 042-483-8889</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B02%EB%8F%99%20%EC%9A%B0%EB%A6%AC%EC%A7%91" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B02%EB%8F%99%20%EC%9A%B0%EB%A6%AC%EC%A7%91" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="우리집
+삼식이무침, 매운탕
+042-483-8889
+대전 서구 둔산2동 1185">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="51" data-cat="한식" data-gu="동구" data-q="개천식당이북식손만두국,튀김만두동구원동62-1한식">
+<div class="top"><span class="tag">🍚 한식 · 동구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>개천식당</h3><p class="menu">🥟 이북식손만두국, 튀김만두</p>
+<p class="addr">대전 동구 원동 62-1</p>
+<div class="btns"><a class="b call" href="tel:042-256-5627">📞 042-256-5627</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%9B%90%EB%8F%99%20%EA%B0%9C%EC%B2%9C%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%9B%90%EB%8F%99%20%EA%B0%9C%EC%B2%9C%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="개천식당
+이북식손만두국, 튀김만두
+042-256-5627
+대전 동구 원동 62-1">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="52" data-cat="한식" data-gu="대덕구" data-q="양평칼국수콩국수양평칼국수,파김치대덕구중리동166-10한식">
+<div class="top"><span class="tag">🍚 한식 · 대덕구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>양평칼국수콩국수</h3><p class="menu">🍜 양평칼국수, 파김치</p>
+<p class="addr">대전 대덕구 중리동 166-10</p>
+<div class="btns"><a class="b call" href="tel:042-635-1121">📞 042-635-1121</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%A4%91%EB%A6%AC%EB%8F%99%20%EC%96%91%ED%8F%89%EC%B9%BC%EA%B5%AD%EC%88%98%EC%BD%A9%EA%B5%AD%EC%88%98" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%A4%91%EB%A6%AC%EB%8F%99%20%EC%96%91%ED%8F%89%EC%B9%BC%EA%B5%AD%EC%88%98%EC%BD%A9%EA%B5%AD%EC%88%98" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="양평칼국수콩국수
+양평칼국수, 파김치
+042-635-1121
+대전 대덕구 중리동 166-10">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="53" data-cat="한식" data-gu="중구" data-q="복수분식얼큰칼국수,주먹밥중구대흥동467-4한식">
+<div class="top"><span class="tag">🍚 한식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>복수분식</h3><p class="menu">🍜 얼큰칼국수, 주먹밥</p>
+<p class="addr">대전 중구 대흥동 467-4</p>
+<div class="btns"><a class="b call" href="tel:042-253-6518">📞 042-253-6518</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%8C%80%ED%9D%A5%EB%8F%99%20%EB%B3%B5%EC%88%98%EB%B6%84%EC%8B%9D" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%8C%80%ED%9D%A5%EB%8F%99%20%EB%B3%B5%EC%88%98%EB%B6%84%EC%8B%9D" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="복수분식
+얼큰칼국수, 주먹밥
+042-253-6518
+대전 중구 대흥동 467-4">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="54" data-cat="한식" data-gu="서구" data-q="양반수제비얼큰,순한수제비,만두서구탄방동787한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>양반수제비</h3><p class="menu">🍜 얼큰, 순한수제비, 만두</p>
+<p class="addr">대전 서구 탄방동 787</p>
+<div class="btns"><a class="b call" href="tel:042-483-3210">📞 042-483-3210</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%ED%83%84%EB%B0%A9%EB%8F%99%20%EC%96%91%EB%B0%98%EC%88%98%EC%A0%9C%EB%B9%84" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%ED%83%84%EB%B0%A9%EB%8F%99%20%EC%96%91%EB%B0%98%EC%88%98%EC%A0%9C%EB%B9%84" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="양반수제비
+얼큰, 순한수제비, 만두
+042-483-3210
+대전 서구 탄방동 787">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="55" data-cat="한식" data-gu="유성구" data-q="다해어죽어죽유성구봉명동551-7한식">
+<div class="top"><span class="tag">🍚 한식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>다해어죽</h3><p class="menu">🐟 어죽</p>
+<p class="addr">대전 유성구 봉명동 551-7</p>
+<div class="btns"><a class="b call" href="tel:042-822-3613">📞 042-822-3613</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%B4%89%EB%AA%85%EB%8F%99%20%EB%8B%A4%ED%95%B4%EC%96%B4%EC%A3%BD" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%B4%89%EB%AA%85%EB%8F%99%20%EB%8B%A4%ED%95%B4%EC%96%B4%EC%A3%BD" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="다해어죽
+어죽
+042-822-3613
+대전 유성구 봉명동 551-7">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="56" data-cat="한식" data-gu="대덕구" data-q="모들식탁돌솥밥정식+제육볶음대덕구목상동866-10한식">
+<div class="top"><span class="tag">🍚 한식 · 대덕구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>모들식탁</h3><p class="menu">🍚 돌솥밥정식+제육볶음</p>
+<p class="addr">대전 대덕구 목상동 866-10</p>
+<div class="btns"><a class="b call" href="tel:0507-1385-0677">📞 0507-1385-0677</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%AA%A9%EC%83%81%EB%8F%99%20%EB%AA%A8%EB%93%A4%EC%8B%9D%ED%83%81" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%AA%A9%EC%83%81%EB%8F%99%20%EB%AA%A8%EB%93%A4%EC%8B%9D%ED%83%81" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="모들식탁
+돌솥밥정식+제육볶음
+0507-1385-0677
+대전 대덕구 목상동 866-10">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="57" data-cat="한식" data-gu="유성구" data-q="유기농늘푸른쌈밥수육,오리훈제쌈밥정식유성구구암동591-3한식">
+<div class="top"><span class="tag">🍚 한식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>유기농늘푸른쌈밥</h3><p class="menu">🥩 수육, 오리훈제 쌈밥정식</p>
+<p class="addr">대전 유성구 구암동 591-3</p>
+<div class="btns"><a class="b call" href="tel:042-823-3366">📞 042-823-3366</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B5%AC%EC%95%94%EB%8F%99%20%EC%9C%A0%EA%B8%B0%EB%86%8D%EB%8A%98%ED%91%B8%EB%A5%B8%EC%8C%88%EB%B0%A5" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B5%AC%EC%95%94%EB%8F%99%20%EC%9C%A0%EA%B8%B0%EB%86%8D%EB%8A%98%ED%91%B8%EB%A5%B8%EC%8C%88%EB%B0%A5" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="유기농늘푸른쌈밥
+수육, 오리훈제 쌈밥정식
+042-823-3366
+대전 유성구 구암동 591-3">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="58" data-cat="한식" data-gu="동구" data-q="동태탕에집중하다동태탕,동태전동구신흥동214한식">
+<div class="top"><span class="tag">🍚 한식 · 동구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>동태탕에집중하다</h3><p class="menu">🐟 동태탕, 동태전</p>
+<p class="addr">대전 동구 신흥동 214</p>
+<div class="btns"><a class="b call" href="tel:042-271-5551">📞 042-271-5551</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%8B%A0%ED%9D%A5%EB%8F%99%20%EB%8F%99%ED%83%9C%ED%83%95%EC%97%90%EC%A7%91%EC%A4%91%ED%95%98%EB%8B%A4" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%8B%A0%ED%9D%A5%EB%8F%99%20%EB%8F%99%ED%83%9C%ED%83%95%EC%97%90%EC%A7%91%EC%A4%91%ED%95%98%EB%8B%A4" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="동태탕에집중하다
+동태탕, 동태전
+042-271-5551
+대전 동구 신흥동 214">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="59" data-cat="한식" data-gu="중구" data-q="고단백식당콩국수중구선화동282-11한식">
+<div class="top"><span class="tag">🍚 한식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>고단백식당</h3><p class="menu">🍜 콩국수</p>
+<p class="addr">대전 중구 선화동 282-11</p>
+<div class="btns"><a class="b call" href="tel:042-257-3681">📞 042-257-3681</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%84%A0%ED%99%94%EB%8F%99%20%EA%B3%A0%EB%8B%A8%EB%B0%B1%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%84%A0%ED%99%94%EB%8F%99%20%EA%B3%A0%EB%8B%A8%EB%B0%B1%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="고단백식당
+콩국수
+042-257-3681
+대전 중구 선화동 282-11">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="60" data-cat="한식" data-gu="중구" data-q="육교회관한방오리중구유천동163-21한식">
+<div class="top"><span class="tag">🍚 한식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>육교회관</h3><p class="menu">🦆 한방오리</p>
+<p class="addr">대전 중구 유천동 163-21</p>
+<div class="btns"><a class="b call" href="tel:042-581-6211">📞 042-581-6211</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%9C%A0%EC%B2%9C%EB%8F%99%20%EC%9C%A1%EA%B5%90%ED%9A%8C%EA%B4%80" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%9C%A0%EC%B2%9C%EB%8F%99%20%EC%9C%A1%EA%B5%90%ED%9A%8C%EA%B4%80" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="육교회관
+한방오리
+042-581-6211
+대전 중구 유천동 163-21">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="61" data-cat="한식" data-gu="유성구" data-q="정식당뼈갈비찜,뼈전골유성구구암동623-6한식">
+<div class="top"><span class="tag">🍚 한식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>정식당</h3><p class="menu">🥘 뼈갈비찜, 뼈전골</p>
+<p class="addr">대전 유성구 구암동 623-6</p>
+<div class="btns"><a class="b call" href="tel:0507-1357-0745">📞 0507-1357-0745</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B5%AC%EC%95%94%EB%8F%99%20%EC%A0%95%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B5%AC%EC%95%94%EB%8F%99%20%EC%A0%95%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="정식당
+뼈갈비찜, 뼈전골
+0507-1357-0745
+대전 유성구 구암동 623-6">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="62" data-cat="한식" data-gu="유성구" data-q="한우곰탕수육전골유성구전민동368-1한식">
+<div class="top"><span class="tag">🍚 한식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>한우곰탕</h3><p class="menu">🥩 수육전골</p>
+<p class="addr">대전 유성구 전민동 368-1</p>
+<div class="btns"><a class="b call" href="tel:042-861-3313">📞 042-861-3313</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%A0%84%EB%AF%BC%EB%8F%99%20%ED%95%9C%EC%9A%B0%EA%B3%B0%ED%83%95" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%A0%84%EB%AF%BC%EB%8F%99%20%ED%95%9C%EC%9A%B0%EA%B3%B0%ED%83%95" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="한우곰탕
+수육전골
+042-861-3313
+대전 유성구 전민동 368-1">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="63" data-cat="한식" data-gu="중구" data-q="손이가어죽칼국수어죽칼국수,족발중구선화동20한식">
+<div class="top"><span class="tag">🍚 한식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>손이가 어죽칼국수</h3><p class="menu">🐟 어죽칼국수, 족발</p>
+<p class="addr">대전 중구 선화동 20</p>
+<div class="btns"><a class="b call" href="tel:0507-457-9972">📞 0507-457-9972</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%84%A0%ED%99%94%EB%8F%99%20%EC%86%90%EC%9D%B4%EA%B0%80%20%EC%96%B4%EC%A3%BD%EC%B9%BC%EA%B5%AD%EC%88%98" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%84%A0%ED%99%94%EB%8F%99%20%EC%86%90%EC%9D%B4%EA%B0%80%20%EC%96%B4%EC%A3%BD%EC%B9%BC%EA%B5%AD%EC%88%98" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="손이가 어죽칼국수
+어죽칼국수, 족발
+0507-457-9972
+대전 중구 선화동 20">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="64" data-cat="한식" data-gu="유성구" data-q="따봉시래기본점시래기차돌쌈유성구봉명동537-3한식">
+<div class="top"><span class="tag">🍚 한식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>따봉시래기 본점</h3><p class="menu">🍚 시래기 차돌쌈</p>
+<p class="addr">대전 유성구 봉명동 537-3</p>
+<div class="btns"><a class="b call" href="tel:0507-1348-0005">📞 0507-1348-0005</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%B4%89%EB%AA%85%EB%8F%99%20%EB%94%B0%EB%B4%89%EC%8B%9C%EB%9E%98%EA%B8%B0%20%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%B4%89%EB%AA%85%EB%8F%99%20%EB%94%B0%EB%B4%89%EC%8B%9C%EB%9E%98%EA%B8%B0%20%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="따봉시래기 본점
+시래기 차돌쌈
+0507-1348-0005
+대전 유성구 봉명동 537-3">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="65" data-cat="한식" data-gu="대덕구" data-q="윤이네집밥청국장백반대덕구중리동99-1한식">
+<div class="top"><span class="tag">🍚 한식 · 대덕구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>윤이네집밥</h3><p class="menu">🥘 청국장백반</p>
+<p class="addr">대전 대덕구 중리동 99-1</p>
+<div class="btns"><a class="b call" href="tel:042-933-6552">📞 042-933-6552</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%A4%91%EB%A6%AC%EB%8F%99%20%EC%9C%A4%EC%9D%B4%EB%84%A4%EC%A7%91%EB%B0%A5" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%A4%91%EB%A6%AC%EB%8F%99%20%EC%9C%A4%EC%9D%B4%EB%84%A4%EC%A7%91%EB%B0%A5" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="윤이네집밥
+청국장백반
+042-933-6552
+대전 대덕구 중리동 99-1">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="66" data-cat="한식" data-gu="동구" data-q="현암뚝방구이연탄불고추장불고기동구삼성동338-12한식">
+<div class="top"><span class="tag">🍚 한식 · 동구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>현암뚝방구이</h3><p class="menu">🍖 연탄불 고추장불고기</p>
+<p class="addr">대전 동구 삼성동 338-12</p>
+<div class="btns"><a class="b call" href="tel:042-626-1195">📞 042-626-1195</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%82%BC%EC%84%B1%EB%8F%99%20%ED%98%84%EC%95%94%EB%9A%9D%EB%B0%A9%EA%B5%AC%EC%9D%B4" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%82%BC%EC%84%B1%EB%8F%99%20%ED%98%84%EC%95%94%EB%9A%9D%EB%B0%A9%EA%B5%AC%EC%9D%B4" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="현암뚝방구이
+연탄불 고추장불고기
+042-626-1195
+대전 동구 삼성동 338-12">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="67" data-cat="한식" data-gu="서구" data-q="달빛에구운고등어화덕고등어구이서구도마동191-7한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>달빛에구운고등어</h3><p class="menu">🐟 화덕고등어구이</p>
+<p class="addr">대전 서구 도마동 191-7</p>
+<div class="btns"><a class="b call" href="tel:0507-1376-1504">📞 0507-1376-1504</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%8F%84%EB%A7%88%EB%8F%99%20%EB%8B%AC%EB%B9%9B%EC%97%90%EA%B5%AC%EC%9A%B4%EA%B3%A0%EB%93%B1%EC%96%B4" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%8F%84%EB%A7%88%EB%8F%99%20%EB%8B%AC%EB%B9%9B%EC%97%90%EA%B5%AC%EC%9A%B4%EA%B3%A0%EB%93%B1%EC%96%B4" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="달빛에구운고등어
+화덕고등어구이
+0507-1376-1504
+대전 서구 도마동 191-7">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="68" data-cat="한식" data-gu="서구" data-q="혜순이네간장게장간장게장+솥밥서구괴정동89-16한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>혜순이네 간장게장</h3><p class="menu">🦀 간장게장+솥밥</p>
+<p class="addr">대전 서구 괴정동 89-16</p>
+<div class="btns"><a class="b call" href="tel:042-526-2840">📞 042-526-2840</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B4%B4%EC%A0%95%EB%8F%99%20%ED%98%9C%EC%88%9C%EC%9D%B4%EB%84%A4%20%EA%B0%84%EC%9E%A5%EA%B2%8C%EC%9E%A5" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B4%B4%EC%A0%95%EB%8F%99%20%ED%98%9C%EC%88%9C%EC%9D%B4%EB%84%A4%20%EA%B0%84%EC%9E%A5%EA%B2%8C%EC%9E%A5" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="혜순이네 간장게장
+간장게장+솥밥
+042-526-2840
+대전 서구 괴정동 89-16">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="69" data-cat="한식" data-gu="유성구" data-q="신성동고모네고추장불고기,들깨수제비유성구신성동210-84한식">
+<div class="top"><span class="tag">🍚 한식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>신성동고모네</h3><p class="menu">🍖 고추장불고기, 들깨수제비</p>
+<p class="addr">대전 유성구 신성동 210-84</p>
+<div class="btns"><a class="b call" href="tel:042-863-0992">📞 042-863-0992</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%8B%A0%EC%84%B1%EB%8F%99%20%EC%8B%A0%EC%84%B1%EB%8F%99%EA%B3%A0%EB%AA%A8%EB%84%A4" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%8B%A0%EC%84%B1%EB%8F%99%20%EC%8B%A0%EC%84%B1%EB%8F%99%EA%B3%A0%EB%AA%A8%EB%84%A4" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="신성동고모네
+고추장불고기, 들깨수제비
+042-863-0992
+대전 유성구 신성동 210-84">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="70" data-cat="한식" data-gu="중구" data-q="대전가락국수잔치국수,꼬마김밥,토스트중구은행동129-4한식">
+<div class="top"><span class="tag">🍚 한식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>대전가락국수</h3><p class="menu">🍜 잔치국수, 꼬마김밥, 토스트</p>
+<p class="addr">대전 중구 은행동 129-4</p>
+<div class="btns"><a class="b call" href="tel:010-8804-1183">📞 010-8804-1183</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%9D%80%ED%96%89%EB%8F%99%20%EB%8C%80%EC%A0%84%EA%B0%80%EB%9D%BD%EA%B5%AD%EC%88%98" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%9D%80%ED%96%89%EB%8F%99%20%EB%8C%80%EC%A0%84%EA%B0%80%EB%9D%BD%EA%B5%AD%EC%88%98" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="대전가락국수
+잔치국수, 꼬마김밥, 토스트
+010-8804-1183
+대전 중구 은행동 129-4">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="71" data-cat="한식" data-gu="서구" data-q="이하선삼동오징어돌판오징어볶음.오징어찌개서구둔산동1975한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>이하선 삼동오징어</h3><p class="menu">🦑 돌판오징어볶음.오징어찌개</p>
+<p class="addr">대전 서구 둔산동 1975</p>
+<div class="btns"><a class="b call" href="tel:0507-1324-5411">📞 0507-1324-5411</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EC%9D%B4%ED%95%98%EC%84%A0%20%EC%82%BC%EB%8F%99%EC%98%A4%EC%A7%95%EC%96%B4" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EC%9D%B4%ED%95%98%EC%84%A0%20%EC%82%BC%EB%8F%99%EC%98%A4%EC%A7%95%EC%96%B4" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="이하선 삼동오징어
+돌판오징어볶음.오징어찌개
+0507-1324-5411
+대전 서구 둔산동 1975">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="72" data-cat="한식" data-gu="서구" data-q="가마솥보은순대순대국밥,순대곱창전골서구갈마동432-6한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>가마솥보은순대</h3><p class="menu">🍚 순대국밥, 순대곱창전골</p>
+<p class="addr">대전 서구 갈마동 432-6</p>
+<div class="btns"><a class="b call" href="tel:042-535-7605">📞 042-535-7605</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B0%88%EB%A7%88%EB%8F%99%20%EA%B0%80%EB%A7%88%EC%86%A5%EB%B3%B4%EC%9D%80%EC%88%9C%EB%8C%80" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B0%88%EB%A7%88%EB%8F%99%20%EA%B0%80%EB%A7%88%EC%86%A5%EB%B3%B4%EC%9D%80%EC%88%9C%EB%8C%80" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="가마솥보은순대
+순대국밥, 순대곱창전골
+042-535-7605
+대전 서구 갈마동 432-6">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="73" data-cat="한식" data-gu="중구" data-q="산내뜨끈이감자탕뼈해장국,감자탕중구석교동8-8한식">
+<div class="top"><span class="tag">🍚 한식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>산내뜨끈이감자탕</h3><p class="menu">🥘 뼈해장국, 감자탕</p>
+<p class="addr">대전 중구 석교동 8-8</p>
+<div class="btns"><a class="b call" href="tel:042-273-3111">📞 042-273-3111</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%84%9D%EA%B5%90%EB%8F%99%20%EC%82%B0%EB%82%B4%EB%9C%A8%EB%81%88%EC%9D%B4%EA%B0%90%EC%9E%90%ED%83%95" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%84%9D%EA%B5%90%EB%8F%99%20%EC%82%B0%EB%82%B4%EB%9C%A8%EB%81%88%EC%9D%B4%EA%B0%90%EC%9E%90%ED%83%95" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="산내뜨끈이감자탕
+뼈해장국, 감자탕
+042-273-3111
+대전 중구 석교동 8-8">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="74" data-cat="한식" data-gu="중구" data-q="뼈구이농민뜨끈이뼈구이중구대흥동119-3한식">
+<div class="top"><span class="tag">🍚 한식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>뼈구이 농민뜨끈이</h3><p class="menu">🍖 뼈구이</p>
+<p class="addr">대전 중구 대흥동 119-3</p>
+<div class="btns"><a class="b call" href="tel:0507-1343-5610">📞 0507-1343-5610</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%8C%80%ED%9D%A5%EB%8F%99%20%EB%BC%88%EA%B5%AC%EC%9D%B4%20%EB%86%8D%EB%AF%BC%EB%9C%A8%EB%81%88%EC%9D%B4" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%8C%80%ED%9D%A5%EB%8F%99%20%EB%BC%88%EA%B5%AC%EC%9D%B4%20%EB%86%8D%EB%AF%BC%EB%9C%A8%EB%81%88%EC%9D%B4" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="뼈구이 농민뜨끈이
+뼈구이
+0507-1343-5610
+대전 중구 대흥동 119-3">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="75" data-cat="한식" data-gu="중구" data-q="육교회관한방오리중구유천동163-21한식">
+<div class="top"><span class="tag">🍚 한식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>육교회관</h3><p class="menu">🦆 한방오리</p>
+<p class="addr">대전 중구 유천동 163-21</p>
+<div class="btns"><a class="b call" href="tel:042-581-6211">📞 042-581-6211</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%9C%A0%EC%B2%9C%EB%8F%99%20%EC%9C%A1%EA%B5%90%ED%9A%8C%EA%B4%80" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%9C%A0%EC%B2%9C%EB%8F%99%20%EC%9C%A1%EA%B5%90%ED%9A%8C%EA%B4%80" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="육교회관
+한방오리
+042-581-6211
+대전 중구 유천동 163-21">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="76" data-cat="한식" data-gu="유성구" data-q="1984그수육칼국수옛날칼국수,보리새우부추전유성구원신흥동539-7한식">
+<div class="top"><span class="tag">🍚 한식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>1984그수육칼국수</h3><p class="menu">🍜 옛날칼국수, 보리새우부추전</p>
+<p class="addr">대전 유성구 원신흥동 539-7</p>
+<div class="btns"><a class="b call" href="tel:042-822-4047">📞 042-822-4047</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%9B%90%EC%8B%A0%ED%9D%A5%EB%8F%99%201984%EA%B7%B8%EC%88%98%EC%9C%A1%EC%B9%BC%EA%B5%AD%EC%88%98" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%9B%90%EC%8B%A0%ED%9D%A5%EB%8F%99%201984%EA%B7%B8%EC%88%98%EC%9C%A1%EC%B9%BC%EA%B5%AD%EC%88%98" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="1984그수육칼국수
+옛날칼국수, 보리새우부추전
+042-822-4047
+대전 유성구 원신흥동 539-7">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="77" data-cat="한식" data-gu="유성구" data-q="따봉시래기본점시래기차돌쌈유성구봉명동537-3한식">
+<div class="top"><span class="tag">🍚 한식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>따봉시래기 본점</h3><p class="menu">🍚 시래기 차돌쌈</p>
+<p class="addr">대전 유성구 봉명동 537-3</p>
+<div class="btns"><a class="b call" href="tel:0507-1348-0005">📞 0507-1348-0005</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%B4%89%EB%AA%85%EB%8F%99%20%EB%94%B0%EB%B4%89%EC%8B%9C%EB%9E%98%EA%B8%B0%20%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%B4%89%EB%AA%85%EB%8F%99%20%EB%94%B0%EB%B4%89%EC%8B%9C%EB%9E%98%EA%B8%B0%20%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="따봉시래기 본점
+시래기 차돌쌈
+0507-1348-0005
+대전 유성구 봉명동 537-3">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="78" data-cat="한식" data-gu="동구" data-q="명랑식당파육개장동구삼성동270-17한식">
+<div class="top"><span class="tag">🍚 한식 · 동구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>명랑식당</h3><p class="menu">🥘 파육개장</p>
+<p class="addr">대전 동구 삼성동 270-17</p>
+<div class="btns"><a class="b call" href="tel:042-623-5031">📞 042-623-5031</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%82%BC%EC%84%B1%EB%8F%99%20%EB%AA%85%EB%9E%91%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%82%BC%EC%84%B1%EB%8F%99%20%EB%AA%85%EB%9E%91%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="명랑식당
+파육개장
+042-623-5031
+대전 동구 삼성동 270-17">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="79" data-cat="한식" data-gu="서구" data-q="보끄미직화쭈꾸미,강황밥서구둔산동13522층한식">
+<div class="top"><span class="tag">🍚 한식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>보끄미</h3><p class="menu">🦑 직화쭈꾸미, 강황밥</p>
+<p class="addr">대전 서구 둔산동 1352 2층</p>
+<div class="btns"><a class="b call" href="tel:0507-1476-8918">📞 0507-1476-8918</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EB%B3%B4%EB%81%84%EB%AF%B8" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EB%B3%B4%EB%81%84%EB%AF%B8" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="보끄미
+직화쭈꾸미, 강황밥
+0507-1476-8918
+대전 서구 둔산동 1352 2층">복사</button></div></article><article class="card" style="--c:#c2410c" data-id="80" data-cat="한식" data-gu="유성구" data-q="원조촌돼지찌개촌돼지찌개,돼지두루치기유성구장대동281-10한식">
+<div class="top"><span class="tag">🍚 한식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>원조촌돼지찌개</h3><p class="menu">🥘 촌돼지찌개, 돼지두루치기</p>
+<p class="addr">대전 유성구 장대동 281-10</p>
+<div class="btns"><a class="b call" href="tel:042-823-1131">📞 042-823-1131</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%9E%A5%EB%8C%80%EB%8F%99%20%EC%9B%90%EC%A1%B0%EC%B4%8C%EB%8F%BC%EC%A7%80%EC%B0%8C%EA%B0%9C" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%9E%A5%EB%8C%80%EB%8F%99%20%EC%9B%90%EC%A1%B0%EC%B4%8C%EB%8F%BC%EC%A7%80%EC%B0%8C%EA%B0%9C" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="원조촌돼지찌개
+촌돼지찌개, 돼지두루치기
+042-823-1131
+대전 유성구 장대동 281-10">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="81" data-cat="양식·디저트" data-gu="서구" data-q="모루에그베네딕트,브런치서구둔산동1202양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>모루</h3><p class="menu">🍳 에그베네딕트, 브런치</p>
+<p class="addr">대전 서구 둔산동 1202</p>
+<div class="btns"><a class="b call" href="tel:042-486-2201">📞 042-486-2201</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EB%AA%A8%EB%A3%A8" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EB%AA%A8%EB%A3%A8" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="모루
+에그베네딕트, 브런치
+042-486-2201
+대전 서구 둔산동 1202">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="82" data-cat="양식·디저트" data-gu="서구" data-q="설해돈치즈돈까스+갈비찜서구둔산동993양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>설해돈</h3><p class="menu">🍱 치즈돈까스+갈비찜</p>
+<p class="addr">대전 서구 둔산동 993</p>
+<div class="btns"><a class="b call" href="tel:042-484-1119">📞 042-484-1119</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EC%84%A4%ED%95%B4%EB%8F%88" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EC%84%A4%ED%95%B4%EB%8F%88" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="설해돈
+치즈돈까스+갈비찜
+042-484-1119
+대전 서구 둔산동 993">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="83" data-cat="양식·디저트" data-gu="서구" data-q="텀즈업브로브런치서구둔산2동1282양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>텀즈업브로</h3><p class="menu">🍳 브런치</p>
+<p class="addr">대전 서구 둔산2동 1282</p>
+<div class="btns"><a class="b call" href="tel:042-489-1985">📞 042-489-1985</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B02%EB%8F%99%20%ED%85%80%EC%A6%88%EC%97%85%EB%B8%8C%EB%A1%9C" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B02%EB%8F%99%20%ED%85%80%EC%A6%88%EC%97%85%EB%B8%8C%EB%A1%9C" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="텀즈업브로
+브런치
+042-489-1985
+대전 서구 둔산2동 1282">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="84" data-cat="양식·디저트" data-gu="유성구" data-q="플레이버거수제버거유성구전민동390-4양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>플레이버거</h3><p class="menu">🍔 수제버거</p>
+<p class="addr">대전 유성구 전민동 390-4</p>
+<div class="btns"><a class="b call" href="tel:042-863-7336">📞 042-863-7336</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%A0%84%EB%AF%BC%EB%8F%99%20%ED%94%8C%EB%A0%88%EC%9D%B4%EB%B2%84%EA%B1%B0" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%A0%84%EB%AF%BC%EB%8F%99%20%ED%94%8C%EB%A0%88%EC%9D%B4%EB%B2%84%EA%B1%B0" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="플레이버거
+수제버거
+042-863-7336
+대전 유성구 전민동 390-4">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="85" data-cat="양식·디저트" data-gu="유성구" data-q="피제리아614화덕피자,이탈리아피자유성구죽동614-7양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>피제리아614</h3><p class="menu">🍕 화덕피자, 이탈리아피자</p>
+<p class="addr">대전 유성구 죽동 614-7</p>
+<div class="btns"><a class="b call" href="tel:042-826-6147">📞 042-826-6147</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%A3%BD%EB%8F%99%20%ED%94%BC%EC%A0%9C%EB%A6%AC%EC%95%84614" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%A3%BD%EB%8F%99%20%ED%94%BC%EC%A0%9C%EB%A6%AC%EC%95%84614" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="피제리아614
+화덕피자, 이탈리아피자
+042-826-6147
+대전 유성구 죽동 614-7">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="86" data-cat="양식·디저트" data-gu="서구" data-q="버기즈수제버거서구탄방동7591층양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>버기즈</h3><p class="menu">🍔 수제버거</p>
+<p class="addr">대전 서구 탄방동 759 1층</p>
+<div class="btns"><a class="b call" href="tel:042-486-3535">📞 042-486-3535</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%ED%83%84%EB%B0%A9%EB%8F%99%20%EB%B2%84%EA%B8%B0%EC%A6%88" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%ED%83%84%EB%B0%A9%EB%8F%99%20%EB%B2%84%EA%B8%B0%EC%A6%88" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="버기즈
+수제버거
+042-486-3535
+대전 서구 탄방동 759 1층">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="87" data-cat="양식·디저트" data-gu="동구" data-q="더리스브라질식바베큐동구마산동439-9양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 동구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>더리스</h3><p class="menu">🥩 브라질식 바베큐</p>
+<p class="addr">대전 동구 마산동 439-9</p>
+<div class="btns"><a class="b call" href="tel:042-283-9922">📞 042-283-9922</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%A7%88%EC%82%B0%EB%8F%99%20%EB%8D%94%EB%A6%AC%EC%8A%A4" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%A7%88%EC%82%B0%EB%8F%99%20%EB%8D%94%EB%A6%AC%EC%8A%A4" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="더리스
+브라질식 바베큐
+042-283-9922
+대전 동구 마산동 439-9">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="88" data-cat="양식·디저트" data-gu="서구" data-q="위모스테이크,꼬치그릴볶음밥서구둔산동1273양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>위모</h3><p class="menu">🥩 스테이크, 꼬치그릴볶음밥</p>
+<p class="addr">대전 서구 둔산동 1273</p>
+<div class="btns"><a class="b call" href="tel:042-487-1273">📞 042-487-1273</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EC%9C%84%EB%AA%A8" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EC%9C%84%EB%AA%A8" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="위모
+스테이크, 꼬치그릴볶음밥
+042-487-1273
+대전 서구 둔산동 1273">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="89" data-cat="양식·디저트" data-gu="서구" data-q="심스스모크하우스텍사스바베큐서구탄방동707/직영점양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>심스스모크하우스</h3><p class="menu">🥩 텍사스바베큐</p>
+<p class="addr">대전 서구 탄방동 707 / 직영점</p>
+<div class="btns"><a class="b call" href="tel:042-488-2060">📞 042-488-2060</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%ED%83%84%EB%B0%A9%EB%8F%99%20%EC%8B%AC%EC%8A%A4%EC%8A%A4%EB%AA%A8%ED%81%AC%ED%95%98%EC%9A%B0%EC%8A%A4" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%ED%83%84%EB%B0%A9%EB%8F%99%20%EC%8B%AC%EC%8A%A4%EC%8A%A4%EB%AA%A8%ED%81%AC%ED%95%98%EC%9A%B0%EC%8A%A4" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="심스스모크하우스
+텍사스바베큐
+042-488-2060
+대전 서구 탄방동 707 / 직영점">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="90" data-cat="양식·디저트" data-gu="서구" data-q="도군함박치즈함박,크림소스함박서구둔산동1195양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>도군함박</h3><p class="menu">🥩 치즈함박, 크림소스함박</p>
+<p class="addr">대전 서구 둔산동 1195</p>
+<div class="btns"><a class="b call" href="tel:0507-1401-4260">📞 0507-1401-4260</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EB%8F%84%EA%B5%B0%ED%95%A8%EB%B0%95" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EB%8F%84%EA%B5%B0%ED%95%A8%EB%B0%95" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="도군함박
+치즈함박, 크림소스함박
+0507-1401-4260
+대전 서구 둔산동 1195">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="91" data-cat="양식·디저트" data-gu="서구" data-q="돈까스정석등심돈까스,안심돈까스서구탄방동691양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>돈까스정석</h3><p class="menu">🍱 등심돈까스, 안심돈까스</p>
+<p class="addr">대전 서구 탄방동 691</p>
+<div class="btns"><a class="b call" href="tel:0507-1486-3700">📞 0507-1486-3700</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%ED%83%84%EB%B0%A9%EB%8F%99%20%EB%8F%88%EA%B9%8C%EC%8A%A4%EC%A0%95%EC%84%9D" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%ED%83%84%EB%B0%A9%EB%8F%99%20%EB%8F%88%EA%B9%8C%EC%8A%A4%EC%A0%95%EC%84%9D" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="돈까스정석
+등심돈까스, 안심돈까스
+0507-1486-3700
+대전 서구 탄방동 691">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="92" data-cat="양식·디저트" data-gu="동구" data-q="어글리딜리셔스오겹살포르게따동구대동357-1양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 동구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>어글리딜리셔스</h3><p class="menu">🥩 오겹살포르게따</p>
+<p class="addr">대전 동구 대동 357-1</p>
+<div class="btns"><a class="b call" href="tel:0507-1376-7459">📞 0507-1376-7459</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%8C%80%EB%8F%99%20%EC%96%B4%EA%B8%80%EB%A6%AC%EB%94%9C%EB%A6%AC%EC%85%94%EC%8A%A4" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%8C%80%EB%8F%99%20%EC%96%B4%EA%B8%80%EB%A6%AC%EB%94%9C%EB%A6%AC%EC%85%94%EC%8A%A4" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="어글리딜리셔스
+오겹살포르게따
+0507-1376-7459
+대전 동구 대동 357-1">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="93" data-cat="양식·디저트" data-gu="유성구" data-q="코하루홍콩와플유성구원신흥동502-10양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>코하루</h3><p class="menu">🧇 홍콩와플</p>
+<p class="addr">대전 유성구 원신흥동 502-10</p>
+<div class="btns"><a class="b call" href="tel:0507-1310-5976">📞 0507-1310-5976</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%9B%90%EC%8B%A0%ED%9D%A5%EB%8F%99%20%EC%BD%94%ED%95%98%EB%A3%A8" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%9B%90%EC%8B%A0%ED%9D%A5%EB%8F%99%20%EC%BD%94%ED%95%98%EB%A3%A8" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="코하루
+홍콩와플
+0507-1310-5976
+대전 유성구 원신흥동 502-10">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="94" data-cat="양식·디저트" data-gu="유성구" data-q="오드카라멜페스츄리와플,크림샌드유성구상대동452-8양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>오드카라멜</h3><p class="menu">🧇 페스츄리와플, 크림샌드</p>
+<p class="addr">대전 유성구 상대동 452-8</p>
+<div class="btns"><a class="b call" href="tel:0507-1361-4528">📞 0507-1361-4528</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%83%81%EB%8C%80%EB%8F%99%20%EC%98%A4%EB%93%9C%EC%B9%B4%EB%9D%BC%EB%A9%9C" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%83%81%EB%8C%80%EB%8F%99%20%EC%98%A4%EB%93%9C%EC%B9%B4%EB%9D%BC%EB%A9%9C" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="오드카라멜
+페스츄리와플, 크림샌드
+0507-1361-4528
+대전 유성구 상대동 452-8">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="95" data-cat="양식·디저트" data-gu="서구" data-q="테이스티브라운브라운스테이크,뽀르게따서구내동31-9양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>테이스티브라운</h3><p class="menu">🥩 브라운스테이크, 뽀르게따</p>
+<p class="addr">대전 서구 내동 31-9</p>
+<div class="btns"><a class="b call" href="tel:010-6300-5302">📞 010-6300-5302</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%82%B4%EB%8F%99%20%ED%85%8C%EC%9D%B4%EC%8A%A4%ED%8B%B0%EB%B8%8C%EB%9D%BC%EC%9A%B4" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%82%B4%EB%8F%99%20%ED%85%8C%EC%9D%B4%EC%8A%A4%ED%8B%B0%EB%B8%8C%EB%9D%BC%EC%9A%B4" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="테이스티브라운
+브라운스테이크, 뽀르게따
+010-6300-5302
+대전 서구 내동 31-9">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="96" data-cat="양식·디저트" data-gu="서구" data-q="듀플렉스화덕피자,파스타서구도안동1042양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>듀플렉스</h3><p class="menu">🍕 화덕피자, 파스타</p>
+<p class="addr">대전 서구 도안동 1042</p>
+<div class="btns"><a class="b call" href="tel:0507-1382-0505">📞 0507-1382-0505</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%8F%84%EC%95%88%EB%8F%99%20%EB%93%80%ED%94%8C%EB%A0%89%EC%8A%A4" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%8F%84%EC%95%88%EB%8F%99%20%EB%93%80%ED%94%8C%EB%A0%89%EC%8A%A4" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="듀플렉스
+화덕피자, 파스타
+0507-1382-0505
+대전 서구 도안동 1042">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="97" data-cat="양식·디저트" data-gu="서구" data-q="향옥찻집호박빙수,아인슈패너서구도안동1101양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>향옥찻집</h3><p class="menu">🍧 호박빙수, 아인슈패너</p>
+<p class="addr">대전 서구 도안동 1101</p>
+<div class="btns"><a class="b call" href="tel:042-543-4916">📞 042-543-4916</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%8F%84%EC%95%88%EB%8F%99%20%ED%96%A5%EC%98%A5%EC%B0%BB%EC%A7%91" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%8F%84%EC%95%88%EB%8F%99%20%ED%96%A5%EC%98%A5%EC%B0%BB%EC%A7%91" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="향옥찻집
+호박빙수, 아인슈패너
+042-543-4916
+대전 서구 도안동 1101">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="98" data-cat="양식·디저트" data-gu="유성구" data-q="커피를해랑수제디저트,빙수유성구원신흥동568-1양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>커피를해랑</h3><p class="menu">🍰 수제디저트, 빙수</p>
+<p class="addr">대전 유성구 원신흥동 568-1</p>
+<div class="btns"><a class="b call" href="tel:0507-1362-2853">📞 0507-1362-2853</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%9B%90%EC%8B%A0%ED%9D%A5%EB%8F%99%20%EC%BB%A4%ED%94%BC%EB%A5%BC%ED%95%B4%EB%9E%91" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%9B%90%EC%8B%A0%ED%9D%A5%EB%8F%99%20%EC%BB%A4%ED%94%BC%EB%A5%BC%ED%95%B4%EB%9E%91" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="커피를해랑
+수제디저트, 빙수
+0507-1362-2853
+대전 유성구 원신흥동 568-1">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="99" data-cat="양식·디저트" data-gu="유성구" data-q="봉다리크랩보일링쉬림프유성구반석동580-21양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>봉다리크랩</h3><p class="menu">🍤 보일링쉬림프</p>
+<p class="addr">대전 유성구 반석동 580-21</p>
+<div class="btns"><a class="b call" href="tel:0507-1481-5554">📞 0507-1481-5554</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%B0%98%EC%84%9D%EB%8F%99%20%EB%B4%89%EB%8B%A4%EB%A6%AC%ED%81%AC%EB%9E%A9" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%B0%98%EC%84%9D%EB%8F%99%20%EB%B4%89%EB%8B%A4%EB%A6%AC%ED%81%AC%EB%9E%A9" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="봉다리크랩
+보일링쉬림프
+0507-1481-5554
+대전 유성구 반석동 580-21">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="100" data-cat="양식·디저트" data-gu="유성구" data-q="피제리아다알리화덕피자,마르게르따유성구지족동981-2양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>피제리아다알리</h3><p class="menu">🍕 화덕피자, 마르게르따</p>
+<p class="addr">대전 유성구 지족동 981-2</p>
+<div class="btns"><a class="b call" href="tel:042-825-8308">📞 042-825-8308</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%A7%80%EC%A1%B1%EB%8F%99%20%ED%94%BC%EC%A0%9C%EB%A6%AC%EC%95%84%EB%8B%A4%EC%95%8C%EB%A6%AC" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%A7%80%EC%A1%B1%EB%8F%99%20%ED%94%BC%EC%A0%9C%EB%A6%AC%EC%95%84%EB%8B%A4%EC%95%8C%EB%A6%AC" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="피제리아다알리
+화덕피자, 마르게르따
+042-825-8308
+대전 유성구 지족동 981-2">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="101" data-cat="양식·디저트" data-gu="서구" data-q="마라러브파이다양한수제파이서구둔산동1129양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>마라러브파이</h3><p class="menu">🥧 다양한 수제파이</p>
+<p class="addr">대전 서구 둔산동 1129</p>
+<div class="btns"><a class="b call" href="tel:042-477-1380">📞 042-477-1380</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EB%A7%88%EB%9D%BC%EB%9F%AC%EB%B8%8C%ED%8C%8C%EC%9D%B4" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EB%A7%88%EB%9D%BC%EB%9F%AC%EB%B8%8C%ED%8C%8C%EC%9D%B4" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="마라러브파이
+다양한 수제파이
+042-477-1380
+대전 서구 둔산동 1129">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="102" data-cat="양식·디저트" data-gu="서구" data-q="시옷기역삐읍소금빵서구둔산동966양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>시옷기역삐읍</h3><p class="menu">🥖 소금빵</p>
+<p class="addr">대전 서구 둔산동 966</p>
+<div class="btns"><a class="b call" href="tel:0507-1424-6607">📞 0507-1424-6607</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EC%8B%9C%EC%98%B7%EA%B8%B0%EC%97%AD%EC%82%90%EC%9D%8D" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EC%8B%9C%EC%98%B7%EA%B8%B0%EC%97%AD%EC%82%90%EC%9D%8D" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="시옷기역삐읍
+소금빵
+0507-1424-6607
+대전 서구 둔산동 966">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="103" data-cat="양식·디저트" data-gu="서구" data-q="츄로츄로츄러스서구둔산동1467양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>츄로츄로</h3><p class="menu">🥖 츄러스</p>
+<p class="addr">대전 서구 둔산동 1467</p>
+<div class="btns"><a class="b call" href="tel:0507-2085-4405">📞 0507-2085-4405</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EC%B8%84%EB%A1%9C%EC%B8%84%EB%A1%9C" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EC%B8%84%EB%A1%9C%EC%B8%84%EB%A1%9C" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="츄로츄로
+츄러스
+0507-2085-4405
+대전 서구 둔산동 1467">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="104" data-cat="양식·디저트" data-gu="동구" data-q="빵한모금크로와상동구자양동51-5양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 동구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>빵 한모금</h3><p class="menu">🥐 크로와상</p>
+<p class="addr">대전 동구 자양동 51-5</p>
+<div class="btns"><a class="b call" href="tel:042-626-8018">📞 042-626-8018</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%9E%90%EC%96%91%EB%8F%99%20%EB%B9%B5%20%ED%95%9C%EB%AA%A8%EA%B8%88" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%9E%90%EC%96%91%EB%8F%99%20%EB%B9%B5%20%ED%95%9C%EB%AA%A8%EA%B8%88" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="빵 한모금
+크로와상
+042-626-8018
+대전 동구 자양동 51-5">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="105" data-cat="양식·디저트" data-gu="유성구" data-q="구오베이크샵마늘빵유성구원신흥동535-1양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>구오베이크샵</h3><p class="menu">🥖 마늘빵</p>
+<p class="addr">대전 유성구 원신흥동 535-1</p>
+<div class="btns"><a class="b call" href="tel:070-7869-9595">📞 070-7869-9595</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%9B%90%EC%8B%A0%ED%9D%A5%EB%8F%99%20%EA%B5%AC%EC%98%A4%EB%B2%A0%EC%9D%B4%ED%81%AC%EC%83%B5" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%9B%90%EC%8B%A0%ED%9D%A5%EB%8F%99%20%EA%B5%AC%EC%98%A4%EB%B2%A0%EC%9D%B4%ED%81%AC%EC%83%B5" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="구오베이크샵
+마늘빵
+070-7869-9595
+대전 유성구 원신흥동 535-1">복사</button></div></article><article class="card" style="--c:#9d174d" data-id="106" data-cat="양식·디저트" data-gu="유성구" data-q="달콩수제팥빙수팥빙수,단팥죽유성구봉명동556-17양식·디저트">
+<div class="top"><span class="tag">🍰 양식·디저트 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>달콩수제팥빙수</h3><p class="menu">🍧 팥빙수, 단팥죽</p>
+<p class="addr">대전 유성구 봉명동 556-17</p>
+<div class="btns"><a class="b call" href="tel:0507-1306-5619">📞 0507-1306-5619</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%B4%89%EB%AA%85%EB%8F%99%20%EB%8B%AC%EC%BD%A9%EC%88%98%EC%A0%9C%ED%8C%A5%EB%B9%99%EC%88%98" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%B4%89%EB%AA%85%EB%8F%99%20%EB%8B%AC%EC%BD%A9%EC%88%98%EC%A0%9C%ED%8C%A5%EB%B9%99%EC%88%98" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="달콩수제팥빙수
+팥빙수, 단팥죽
+0507-1306-5619
+대전 유성구 봉명동 556-17">복사</button></div></article><article class="card" style="--c:#1d4ed8" data-id="107" data-cat="일식" data-gu="서구" data-q="미락소바,유부초밥,튀김서구도안동981일식">
+<div class="top"><span class="tag">🍣 일식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>미락</h3><p class="menu">🍜 소바, 유부초밥, 튀김</p>
+<p class="addr">대전 서구 도안동 981</p>
+<div class="btns"><a class="b call" href="tel:042-543-0222">📞 042-543-0222</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%8F%84%EC%95%88%EB%8F%99%20%EB%AF%B8%EB%9D%BD" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%8F%84%EC%95%88%EB%8F%99%20%EB%AF%B8%EB%9D%BD" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="미락
+소바, 유부초밥, 튀김
+042-543-0222
+대전 서구 도안동 981">복사</button></div></article><article class="card" style="--c:#1d4ed8" data-id="108" data-cat="일식" data-gu="중구" data-q="와와돈수제돈카츠중구은행동48-20일식">
+<div class="top"><span class="tag">🍣 일식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>와와돈</h3><p class="menu">🍱 수제돈카츠</p>
+<p class="addr">대전 중구 은행동 48-20</p>
+<div class="btns"><a class="b call" href="tel:0507-1392-0964">📞 0507-1392-0964</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%9D%80%ED%96%89%EB%8F%99%20%EC%99%80%EC%99%80%EB%8F%88" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%9D%80%ED%96%89%EB%8F%99%20%EC%99%80%EC%99%80%EB%8F%88" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="와와돈
+수제돈카츠
+0507-1392-0964
+대전 중구 은행동 48-20">복사</button></div></article><article class="card" style="--c:#1d4ed8" data-id="109" data-cat="일식" data-gu="서구" data-q="삿뽀로런치,디너,주말정식서구만년동282일식">
+<div class="top"><span class="tag">🍣 일식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>삿뽀로</h3><p class="menu">🍣 런치, 디너, 주말정식</p>
+<p class="addr">대전 서구 만년동 282</p>
+<div class="btns"><a class="b call" href="tel:042-482-7766">📞 042-482-7766</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%A7%8C%EB%85%84%EB%8F%99%20%EC%82%BF%EB%BD%80%EB%A1%9C" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%A7%8C%EB%85%84%EB%8F%99%20%EC%82%BF%EB%BD%80%EB%A1%9C" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="삿뽀로
+런치, 디너, 주말정식
+042-482-7766
+대전 서구 만년동 282">복사</button></div></article><article class="card" style="--c:#1d4ed8" data-id="110" data-cat="일식" data-gu="서구" data-q="와타요업텐동서구탄방동58-32/탄방본점일식">
+<div class="top"><span class="tag">🍣 일식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>와타요업</h3><p class="menu">🍤 텐동</p>
+<p class="addr">대전 서구 탄방동 58-32 / 탄방본점</p>
+<div class="btns"><a class="b call" href="tel:010-7649-3220">📞 010-7649-3220</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%ED%83%84%EB%B0%A9%EB%8F%99%20%EC%99%80%ED%83%80%EC%9A%94%EC%97%85" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%ED%83%84%EB%B0%A9%EB%8F%99%20%EC%99%80%ED%83%80%EC%9A%94%EC%97%85" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="와타요업
+텐동
+010-7649-3220
+대전 서구 탄방동 58-32 / 탄방본점">복사</button></div></article><article class="card" style="--c:#1d4ed8" data-id="111" data-cat="일식" data-gu="유성구" data-q="미스터b나가사키짬뽕해물짬뽕,수제군만두유성구갑동391-5일식">
+<div class="top"><span class="tag">🍣 일식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>미스터B나가사키짬뽕</h3><p class="menu">🍜 해물짬뽕, 수제군만두</p>
+<p class="addr">대전 유성구 갑동 391-5</p>
+<div class="btns"><a class="b call" href="tel:0507-1412-0442">📞 0507-1412-0442</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B0%91%EB%8F%99%20%EB%AF%B8%EC%8A%A4%ED%84%B0B%EB%82%98%EA%B0%80%EC%82%AC%ED%82%A4%EC%A7%AC%EB%BD%95" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B0%91%EB%8F%99%20%EB%AF%B8%EC%8A%A4%ED%84%B0B%EB%82%98%EA%B0%80%EC%82%AC%ED%82%A4%EC%A7%AC%EB%BD%95" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="미스터B나가사키짬뽕
+해물짬뽕, 수제군만두
+0507-1412-0442
+대전 유성구 갑동 391-5">복사</button></div></article><article class="card" style="--c:#1d4ed8" data-id="112" data-cat="일식" data-gu="유성구" data-q="무라텐텐동유성구반석동656-4일식">
+<div class="top"><span class="tag">🍣 일식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>무라텐</h3><p class="menu">🍤 텐동</p>
+<p class="addr">대전 유성구 반석동 656-4</p>
+<div class="btns"><a class="b call" href="tel:0507-1328-6564">📞 0507-1328-6564</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%B0%98%EC%84%9D%EB%8F%99%20%EB%AC%B4%EB%9D%BC%ED%85%90" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%B0%98%EC%84%9D%EB%8F%99%20%EB%AC%B4%EB%9D%BC%ED%85%90" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="무라텐
+텐동
+0507-1328-6564
+대전 유성구 반석동 656-4">복사</button></div></article><article class="card" style="--c:#1d4ed8" data-id="113" data-cat="일식" data-gu="유성구" data-q="두툼물회,숙성회유성구봉명동619-2일식">
+<div class="top"><span class="tag">🍣 일식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>두툼</h3><p class="menu">🍣 물회, 숙성회</p>
+<p class="addr">대전 유성구 봉명동 619-2</p>
+<div class="btns"><a class="b call" href="tel:042-823-9486">📞 042-823-9486</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%B4%89%EB%AA%85%EB%8F%99%20%EB%91%90%ED%88%BC" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%B4%89%EB%AA%85%EB%8F%99%20%EB%91%90%ED%88%BC" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="두툼
+물회, 숙성회
+042-823-9486
+대전 유성구 봉명동 619-2">복사</button></div></article><article class="card" style="--c:#1d4ed8" data-id="114" data-cat="일식" data-gu="서구" data-q="도안초밥초밥,생등심돈까스서구도안동1264일식">
+<div class="top"><span class="tag">🍣 일식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>도안초밥</h3><p class="menu">🍣 초밥, 생등심돈까스</p>
+<p class="addr">대전 서구 도안동 1264</p>
+<div class="btns"><a class="b call" href="tel:0507-1315-1488">📞 0507-1315-1488</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%8F%84%EC%95%88%EB%8F%99%20%EB%8F%84%EC%95%88%EC%B4%88%EB%B0%A5" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%8F%84%EC%95%88%EB%8F%99%20%EB%8F%84%EC%95%88%EC%B4%88%EB%B0%A5" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="도안초밥
+초밥, 생등심돈까스
+0507-1315-1488
+대전 서구 도안동 1264">복사</button></div></article><article class="card" style="--c:#1d4ed8" data-id="115" data-cat="일식" data-gu="유성구" data-q="연스시초밥유성구지족동905-3일식">
+<div class="top"><span class="tag">🍣 일식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>연스시</h3><p class="menu">🍣 초밥</p>
+<p class="addr">대전 유성구 지족동 905-3</p>
+<div class="btns"><a class="b call" href="tel:042-822-2996">📞 042-822-2996</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%A7%80%EC%A1%B1%EB%8F%99%20%EC%97%B0%EC%8A%A4%EC%8B%9C" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%A7%80%EC%A1%B1%EB%8F%99%20%EC%97%B0%EC%8A%A4%EC%8B%9C" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="연스시
+초밥
+042-822-2996
+대전 유성구 지족동 905-3">복사</button></div></article><article class="card" style="--c:#1d4ed8" data-id="116" data-cat="일식" data-gu="서구" data-q="미세노센세일본카레,새우튀김,돈까스서구탄방동757일식">
+<div class="top"><span class="tag">🍣 일식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>미세노센세</h3><p class="menu">🍱 일본카레, 새우튀김, 돈까스</p>
+<p class="addr">대전 서구 탄방동 757</p>
+<div class="btns"><a class="b call" href="tel:042-482-0366">📞 042-482-0366</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%ED%83%84%EB%B0%A9%EB%8F%99%20%EB%AF%B8%EC%84%B8%EB%85%B8%EC%84%BC%EC%84%B8" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%ED%83%84%EB%B0%A9%EB%8F%99%20%EB%AF%B8%EC%84%B8%EB%85%B8%EC%84%BC%EC%84%B8" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="미세노센세
+일본카레, 새우튀김, 돈까스
+042-482-0366
+대전 서구 탄방동 757">복사</button></div></article><article class="card" style="--c:#1d4ed8" data-id="117" data-cat="일식" data-gu="유성구" data-q="우산정편백찜,스키야키유성구봉명동619-1일식">
+<div class="top"><span class="tag">🍣 일식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>우산정</h3><p class="menu">🥘 편백찜, 스키야키</p>
+<p class="addr">대전 유성구 봉명동 619-1</p>
+<div class="btns"><a class="b call" href="tel:0507-1375-8822">📞 0507-1375-8822</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%B4%89%EB%AA%85%EB%8F%99%20%EC%9A%B0%EC%82%B0%EC%A0%95" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%B4%89%EB%AA%85%EB%8F%99%20%EC%9A%B0%EC%82%B0%EC%A0%95" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="우산정
+편백찜, 스키야키
+0507-1375-8822
+대전 유성구 봉명동 619-1">복사</button></div></article><article class="card" style="--c:#1d4ed8" data-id="118" data-cat="일식" data-gu="서구" data-q="이리숙성회숙성회서구둔산동1211일식">
+<div class="top"><span class="tag">🍣 일식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>이리 숙성회</h3><p class="menu">🍣 숙성회</p>
+<p class="addr">대전 서구 둔산동 1211</p>
+<div class="btns"><a class="b call" href="tel:0507-1325-4362">📞 0507-1325-4362</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EC%9D%B4%EB%A6%AC%20%EC%88%99%EC%84%B1%ED%9A%8C" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EC%9D%B4%EB%A6%AC%20%EC%88%99%EC%84%B1%ED%9A%8C" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="이리 숙성회
+숙성회
+0507-1325-4362
+대전 서구 둔산동 1211">복사</button></div></article><article class="card" style="--c:#1d4ed8" data-id="119" data-cat="일식" data-gu="서구" data-q="초밥전문점진생선초밥서구갈마동712일식">
+<div class="top"><span class="tag">🍣 일식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>초밥전문점 진</h3><p class="menu">🍣 생선초밥</p>
+<p class="addr">대전 서구 갈마동 712</p>
+<div class="btns"><a class="b call" href="tel:0507-1347-6278">📞 0507-1347-6278</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B0%88%EB%A7%88%EB%8F%99%20%EC%B4%88%EB%B0%A5%EC%A0%84%EB%AC%B8%EC%A0%90%20%EC%A7%84" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B0%88%EB%A7%88%EB%8F%99%20%EC%B4%88%EB%B0%A5%EC%A0%84%EB%AC%B8%EC%A0%90%20%EC%A7%84" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="초밥전문점 진
+생선초밥
+0507-1347-6278
+대전 서구 갈마동 712">복사</button></div></article><article class="card" style="--c:#1d4ed8" data-id="120" data-cat="일식" data-gu="서구" data-q="카츠초돈카츠서구탄방동1254일식">
+<div class="top"><span class="tag">🍣 일식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>카츠초</h3><p class="menu">🍱 돈카츠</p>
+<p class="addr">대전 서구 탄방동 1254</p>
+<div class="btns"><a class="b call" href="tel:0507-1335-9247">📞 0507-1335-9247</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%ED%83%84%EB%B0%A9%EB%8F%99%20%EC%B9%B4%EC%B8%A0%EC%B4%88" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%ED%83%84%EB%B0%A9%EB%8F%99%20%EC%B9%B4%EC%B8%A0%EC%B4%88" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="카츠초
+돈카츠
+0507-1335-9247
+대전 서구 탄방동 1254">복사</button></div></article><article class="card" style="--c:#1d4ed8" data-id="121" data-cat="일식" data-gu="서구" data-q="오빠는장어장어오마카세서구월평동923일식">
+<div class="top"><span class="tag">🍣 일식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>오빠는 장어</h3><p class="menu">🐟 장어 오마카세</p>
+<p class="addr">대전 서구 월평동 923</p>
+<div class="btns"><a class="b call" href="tel:0507-1459-7544">📞 0507-1459-7544</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%9B%94%ED%8F%89%EB%8F%99%20%EC%98%A4%EB%B9%A0%EB%8A%94%20%EC%9E%A5%EC%96%B4" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%9B%94%ED%8F%89%EB%8F%99%20%EC%98%A4%EB%B9%A0%EB%8A%94%20%EC%9E%A5%EC%96%B4" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="오빠는 장어
+장어 오마카세
+0507-1459-7544
+대전 서구 월평동 923">복사</button></div></article><article class="card" style="--c:#1d4ed8" data-id="122" data-cat="일식" data-gu="유성구" data-q="스바라시라멘스바라시라멘,돈코스라멘유성구봉명동611-1일식">
+<div class="top"><span class="tag">🍣 일식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>스바라시라멘</h3><p class="menu">🍜 스바라시라멘, 돈코스라멘</p>
+<p class="addr">대전 유성구 봉명동 611-1</p>
+<div class="btns"><a class="b call" href="tel:0507-1350-7921">📞 0507-1350-7921</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%B4%89%EB%AA%85%EB%8F%99%20%EC%8A%A4%EB%B0%94%EB%9D%BC%EC%8B%9C%EB%9D%BC%EB%A9%98" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%B4%89%EB%AA%85%EB%8F%99%20%EC%8A%A4%EB%B0%94%EB%9D%BC%EC%8B%9C%EB%9D%BC%EB%A9%98" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="스바라시라멘
+스바라시라멘, 돈코스라멘
+0507-1350-7921
+대전 유성구 봉명동 611-1">복사</button></div></article><article class="card" style="--c:#b91c1c" data-id="123" data-cat="중식" data-gu="서구" data-q="갈마짬뽕불짬뽕,게살볶음밥서구갈마1동1468중식">
+<div class="top"><span class="tag">🥟 중식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>갈마짬뽕</h3><p class="menu">🍜 불짬뽕, 게살볶음밥</p>
+<p class="addr">대전 서구 갈마1동 1468</p>
+<div class="btns"><a class="b call" href="tel:042-482-9136">📞 042-482-9136</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B0%88%EB%A7%881%EB%8F%99%20%EA%B0%88%EB%A7%88%EC%A7%AC%EB%BD%95" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B0%88%EB%A7%881%EB%8F%99%20%EA%B0%88%EB%A7%88%EC%A7%AC%EB%BD%95" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="갈마짬뽕
+불짬뽕, 게살볶음밥
+042-482-9136
+대전 서구 갈마1동 1468">복사</button></div></article><article class="card" style="--c:#b91c1c" data-id="124" data-cat="중식" data-gu="중구" data-q="칼짬뽕칼짬뽕중구용두동115-8중식">
+<div class="top"><span class="tag">🥟 중식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>칼짬뽕</h3><p class="menu">🍜 칼짬뽕</p>
+<p class="addr">대전 중구 용두동 115-8</p>
+<div class="btns"><a class="b call" href="tel:0507-1402-7494">📞 0507-1402-7494</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%9A%A9%EB%91%90%EB%8F%99%20%EC%B9%BC%EC%A7%AC%EB%BD%95" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%9A%A9%EB%91%90%EB%8F%99%20%EC%B9%BC%EC%A7%AC%EB%BD%95" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="칼짬뽕
+칼짬뽕
+0507-1402-7494
+대전 중구 용두동 115-8">복사</button></div></article><article class="card" style="--c:#b91c1c" data-id="125" data-cat="중식" data-gu="중구" data-q="동은성냄비짬뽕중구은행동23-2중식">
+<div class="top"><span class="tag">🥟 중식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>동은성</h3><p class="menu">🍜 냄비짬뽕</p>
+<p class="addr">대전 중구 은행동 23-2</p>
+<div class="btns"><a class="b call" href="tel:042-252-3866">📞 042-252-3866</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%9D%80%ED%96%89%EB%8F%99%20%EB%8F%99%EC%9D%80%EC%84%B1" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%9D%80%ED%96%89%EB%8F%99%20%EB%8F%99%EC%9D%80%EC%84%B1" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="동은성
+냄비짬뽕
+042-252-3866
+대전 중구 은행동 23-2">복사</button></div></article><article class="card" style="--c:#b91c1c" data-id="126" data-cat="중식" data-gu="유성구" data-q="천안문냄비짬뽕냄비짬뽕,간짜장유성구신성동152-1중식">
+<div class="top"><span class="tag">🥟 중식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>천안문냄비짬뽕</h3><p class="menu">🍜 냄비짬뽕, 간짜장</p>
+<p class="addr">대전 유성구 신성동 152-1</p>
+<div class="btns"><a class="b call" href="tel:042-861-3377">📞 042-861-3377</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%8B%A0%EC%84%B1%EB%8F%99%20%EC%B2%9C%EC%95%88%EB%AC%B8%EB%83%84%EB%B9%84%EC%A7%AC%EB%BD%95" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%8B%A0%EC%84%B1%EB%8F%99%20%EC%B2%9C%EC%95%88%EB%AC%B8%EB%83%84%EB%B9%84%EC%A7%AC%EB%BD%95" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="천안문냄비짬뽕
+냄비짬뽕, 간짜장
+042-861-3377
+대전 유성구 신성동 152-1">복사</button></div></article><article class="card" style="--c:#b91c1c" data-id="127" data-cat="중식" data-gu="유성구" data-q="부연부딤섬유성구봉명동547-6중식">
+<div class="top"><span class="tag">🥟 중식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>부연부</h3><p class="menu">🥟 딤섬</p>
+<p class="addr">대전 유성구 봉명동 547-6</p>
+<div class="btns"><a class="b call" href="tel:042-826-8008">📞 042-826-8008</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%B4%89%EB%AA%85%EB%8F%99%20%EB%B6%80%EC%97%B0%EB%B6%80" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%B4%89%EB%AA%85%EB%8F%99%20%EB%B6%80%EC%97%B0%EB%B6%80" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="부연부
+딤섬
+042-826-8008
+대전 유성구 봉명동 547-6">복사</button></div></article><article class="card" style="--c:#b91c1c" data-id="128" data-cat="중식" data-gu="유성구" data-q="수통골돌짜장돌짜장,꿔바로우유성구계산동352-1중식">
+<div class="top"><span class="tag">🥟 중식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>수통골돌짜장</h3><p class="menu">🍜 돌짜장, 꿔바로우</p>
+<p class="addr">대전 유성구 계산동 352-1</p>
+<div class="btns"><a class="b call" href="tel:042-825-5844">📞 042-825-5844</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B3%84%EC%82%B0%EB%8F%99%20%EC%88%98%ED%86%B5%EA%B3%A8%EB%8F%8C%EC%A7%9C%EC%9E%A5" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B3%84%EC%82%B0%EB%8F%99%20%EC%88%98%ED%86%B5%EA%B3%A8%EB%8F%8C%EC%A7%9C%EC%9E%A5" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="수통골돌짜장
+돌짜장, 꿔바로우
+042-825-5844
+대전 유성구 계산동 352-1">복사</button></div></article><article class="card" style="--c:#b91c1c" data-id="129" data-cat="중식" data-gu="동구" data-q="산내돌짜장돌짜장동구하소동133-2중식">
+<div class="top"><span class="tag">🥟 중식 · 동구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>산내돌짜장</h3><p class="menu">🍜 돌짜장</p>
+<p class="addr">대전 동구 하소동 133-2</p>
+<div class="btns"><a class="b call" href="tel:042-282-0457">📞 042-282-0457</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%ED%95%98%EC%86%8C%EB%8F%99%20%EC%82%B0%EB%82%B4%EB%8F%8C%EC%A7%9C%EC%9E%A5" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%ED%95%98%EC%86%8C%EB%8F%99%20%EC%82%B0%EB%82%B4%EB%8F%8C%EC%A7%9C%EC%9E%A5" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="산내돌짜장
+돌짜장
+042-282-0457
+대전 동구 하소동 133-2">복사</button></div></article><article class="card" style="--c:#b91c1c" data-id="130" data-cat="중식" data-gu="유성구" data-q="권영철콩짬뽕오징어콩짬뽕유성구구암동623-6중식">
+<div class="top"><span class="tag">🥟 중식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>권영철콩짬뽕</h3><p class="menu">🦑 오징어콩짬뽕</p>
+<p class="addr">대전 유성구 구암동 623-6</p>
+<div class="btns"><a class="b call" href="tel:0507-1438-2292">📞 0507-1438-2292</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B5%AC%EC%95%94%EB%8F%99%20%EA%B6%8C%EC%98%81%EC%B2%A0%EC%BD%A9%EC%A7%AC%EB%BD%95" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B5%AC%EC%95%94%EB%8F%99%20%EA%B6%8C%EC%98%81%EC%B2%A0%EC%BD%A9%EC%A7%AC%EB%BD%95" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="권영철콩짬뽕
+오징어콩짬뽕
+0507-1438-2292
+대전 유성구 구암동 623-6">복사</button></div></article><article class="card" style="--c:#b91c1c" data-id="131" data-cat="중식" data-gu="유성구" data-q="chai510유린기,짬뽕유성구학하동744-2중식">
+<div class="top"><span class="tag">🥟 중식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>CHAI510</h3><p class="menu">🐔 유린기, 짬뽕</p>
+<p class="addr">대전 유성구 학하동 744-2</p>
+<div class="btns"><a class="b call" href="tel:0507-1405-6638">📞 0507-1405-6638</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%ED%95%99%ED%95%98%EB%8F%99%20CHAI510" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%ED%95%99%ED%95%98%EB%8F%99%20CHAI510" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="CHAI510
+유린기, 짬뽕
+0507-1405-6638
+대전 유성구 학하동 744-2">복사</button></div></article><article class="card" style="--c:#b91c1c" data-id="132" data-cat="중식" data-gu="서구" data-q="짬뽕예술관중식코스요리서구정림동118-4중식">
+<div class="top"><span class="tag">🥟 중식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>짬뽕예술관</h3><p class="menu">🍽️ 중식코스요리</p>
+<p class="addr">대전 서구 정림동 118-4</p>
+<div class="btns"><a class="b call" href="tel:042-585-5390">📞 042-585-5390</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%A0%95%EB%A6%BC%EB%8F%99%20%EC%A7%AC%EB%BD%95%EC%98%88%EC%88%A0%EA%B4%80" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%A0%95%EB%A6%BC%EB%8F%99%20%EC%A7%AC%EB%BD%95%EC%98%88%EC%88%A0%EA%B4%80" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="짬뽕예술관
+중식코스요리
+042-585-5390
+대전 서구 정림동 118-4">복사</button></div></article><article class="card" style="--c:#b91c1c" data-id="133" data-cat="중식" data-gu="유성구" data-q="옛날손짜장대명반점손짜장,탕수육유성구장대동303-3중식">
+<div class="top"><span class="tag">🥟 중식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>옛날손짜장대명반점</h3><p class="menu">🍜 손짜장, 탕수육</p>
+<p class="addr">대전 유성구 장대동 303-3</p>
+<div class="btns"><a class="b call" href="tel:042-822-5319">📞 042-822-5319</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%9E%A5%EB%8C%80%EB%8F%99%20%EC%98%9B%EB%82%A0%EC%86%90%EC%A7%9C%EC%9E%A5%EB%8C%80%EB%AA%85%EB%B0%98%EC%A0%90" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%9E%A5%EB%8C%80%EB%8F%99%20%EC%98%9B%EB%82%A0%EC%86%90%EC%A7%9C%EC%9E%A5%EB%8C%80%EB%AA%85%EB%B0%98%EC%A0%90" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="옛날손짜장대명반점
+손짜장, 탕수육
+042-822-5319
+대전 유성구 장대동 303-3">복사</button></div></article><article class="card" style="--c:#b91c1c" data-id="134" data-cat="중식" data-gu="대덕구" data-q="송태루계란짬뽕밥대덕구대화동229-20중식">
+<div class="top"><span class="tag">🥟 중식 · 대덕구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>송태루</h3><p class="menu">🍜 계란짬뽕밥</p>
+<p class="addr">대전 대덕구 대화동 229-20</p>
+<div class="btns"><a class="b call" href="tel:042-541-5788">📞 042-541-5788</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%8C%80%ED%99%94%EB%8F%99%20%EC%86%A1%ED%83%9C%EB%A3%A8" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%8C%80%ED%99%94%EB%8F%99%20%EC%86%A1%ED%83%9C%EB%A3%A8" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="송태루
+계란짬뽕밥
+042-541-5788
+대전 대덕구 대화동 229-20">복사</button></div></article><article class="card" style="--c:#b91c1c" data-id="135" data-cat="중식" data-gu="서구" data-q="서해반점탕수육,옛날볶음밥서구가수원동805-5중식">
+<div class="top"><span class="tag">🥟 중식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>서해반점</h3><p class="menu">🥩 탕수육, 옛날볶음밥</p>
+<p class="addr">대전 서구 가수원동 805-5</p>
+<div class="btns"><a class="b call" href="tel:042-541-5606">📞 042-541-5606</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B0%80%EC%88%98%EC%9B%90%EB%8F%99%20%EC%84%9C%ED%95%B4%EB%B0%98%EC%A0%90" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B0%80%EC%88%98%EC%9B%90%EB%8F%99%20%EC%84%9C%ED%95%B4%EB%B0%98%EC%A0%90" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="서해반점
+탕수육, 옛날볶음밥
+042-541-5606
+대전 서구 가수원동 805-5">복사</button></div></article><article class="card" style="--c:#b91c1c" data-id="136" data-cat="중식" data-gu="서구" data-q="원삭시도삭면둔산딤섬,도삭면서구둔산동1077번지2층중식">
+<div class="top"><span class="tag">🥟 중식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>원삭시도삭면 둔산</h3><p class="menu">🥟 딤섬, 도삭면</p>
+<p class="addr">대전 서구 둔산동 1077번지 2층</p>
+<div class="btns"><a class="b call" href="tel:0507-1339-5499">📞 0507-1339-5499</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EC%9B%90%EC%82%AD%EC%8B%9C%EB%8F%84%EC%82%AD%EB%A9%B4%20%EB%91%94%EC%82%B0" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%91%94%EC%82%B0%EB%8F%99%20%EC%9B%90%EC%82%AD%EC%8B%9C%EB%8F%84%EC%82%AD%EB%A9%B4%20%EB%91%94%EC%82%B0" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="원삭시도삭면 둔산
+딤섬, 도삭면
+0507-1339-5499
+대전 서구 둔산동 1077번지 2층">복사</button></div></article><article class="card" style="--c:#b91c1c" data-id="137" data-cat="중식" data-gu="중구" data-q="홍리성탕수육,볶음밥,간짜장중구대흥동37-2중식">
+<div class="top"><span class="tag">🥟 중식 · 중구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>홍리성</h3><p class="menu">🥩 탕수육, 볶음밥, 간짜장</p>
+<p class="addr">대전 중구 대흥동 37-2</p>
+<div class="btns"><a class="b call" href="tel:042-255-0213">📞 042-255-0213</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%8C%80%ED%9D%A5%EB%8F%99%20%ED%99%8D%EB%A6%AC%EC%84%B1" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%8C%80%ED%9D%A5%EB%8F%99%20%ED%99%8D%EB%A6%AC%EC%84%B1" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="홍리성
+탕수육, 볶음밥, 간짜장
+042-255-0213
+대전 중구 대흥동 37-2">복사</button></div></article><article class="card" style="--c:#b91c1c" data-id="138" data-cat="중식" data-gu="서구" data-q="숭어리짬뽕해물짬뽕서구괴정동67-8중식">
+<div class="top"><span class="tag">🥟 중식 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>숭어리짬뽕</h3><p class="menu">🍜 해물짬뽕</p>
+<p class="addr">대전 서구 괴정동 67-8</p>
+<div class="btns"><a class="b call" href="tel:010-4658-2632">📞 010-4658-2632</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B4%B4%EC%A0%95%EB%8F%99%20%EC%88%AD%EC%96%B4%EB%A6%AC%EC%A7%AC%EB%BD%95" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B4%B4%EC%A0%95%EB%8F%99%20%EC%88%AD%EC%96%B4%EB%A6%AC%EC%A7%AC%EB%BD%95" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="숭어리짬뽕
+해물짬뽕
+010-4658-2632
+대전 서구 괴정동 67-8">복사</button></div></article><article class="card" style="--c:#b91c1c" data-id="139" data-cat="중식" data-gu="유성구" data-q="딤섬관딤섬유성구궁동433-10중식">
+<div class="top"><span class="tag">🥟 중식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>딤섬관</h3><p class="menu">🥟 딤섬</p>
+<p class="addr">대전 유성구 궁동 433-10</p>
+<div class="btns"><a class="b call" href="tel:0507-1421-8942">📞 0507-1421-8942</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B6%81%EB%8F%99%20%EB%94%A4%EC%84%AC%EA%B4%80" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B6%81%EB%8F%99%20%EB%94%A4%EC%84%AC%EA%B4%80" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="딤섬관
+딤섬
+0507-1421-8942
+대전 유성구 궁동 433-10">복사</button></div></article><article class="card" style="--c:#b91c1c" data-id="140" data-cat="중식" data-gu="유성구" data-q="진쇼우이유린기,탄탄면유성구반석동653-8중식">
+<div class="top"><span class="tag">🥟 중식 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>진쇼우이</h3><p class="menu">🐔 유린기, 탄탄면</p>
+<p class="addr">대전 유성구 반석동 653-8</p>
+<div class="btns"><a class="b call" href="tel:0507-1366-6538">📞 0507-1366-6538</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%B0%98%EC%84%9D%EB%8F%99%20%EC%A7%84%EC%87%BC%EC%9A%B0%EC%9D%B4" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%B0%98%EC%84%9D%EB%8F%99%20%EC%A7%84%EC%87%BC%EC%9A%B0%EC%9D%B4" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="진쇼우이
+유린기, 탄탄면
+0507-1366-6538
+대전 유성구 반석동 653-8">복사</button></div></article><article class="card" style="--c:#047857" data-id="141" data-cat="태국·베트남" data-gu="유성구" data-q="타이허브똠양꿍,팟타이,푸팟퐁커리유성구지족동1094-1태국·베트남">
+<div class="top"><span class="tag">🍜 태국·베트남 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>타이허브</h3><p class="menu">🍜 똠양꿍, 팟타이, 푸팟퐁커리</p>
+<p class="addr">대전 유성구 지족동 1094-1</p>
+<div class="btns"><a class="b call" href="tel:0507-1366-6622">📞 0507-1366-6622</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%A7%80%EC%A1%B1%EB%8F%99%20%ED%83%80%EC%9D%B4%ED%97%88%EB%B8%8C" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%A7%80%EC%A1%B1%EB%8F%99%20%ED%83%80%EC%9D%B4%ED%97%88%EB%B8%8C" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="타이허브
+똠양꿍, 팟타이, 푸팟퐁커리
+0507-1366-6622
+대전 유성구 지족동 1094-1">복사</button></div></article><article class="card" style="--c:#047857" data-id="142" data-cat="태국·베트남" data-gu="서구" data-q="8482매운소고기쌀국수서구탄방동91-10태국·베트남">
+<div class="top"><span class="tag">🍜 태국·베트남 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>8482</h3><p class="menu">🍜 매운소고기쌀국수</p>
+<p class="addr">대전 서구 탄방동 91-10</p>
+<div class="btns"><a class="b call" href="tel:0507-1370-2088">📞 0507-1370-2088</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%ED%83%84%EB%B0%A9%EB%8F%99%208482" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%ED%83%84%EB%B0%A9%EB%8F%99%208482" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="8482
+매운소고기쌀국수
+0507-1370-2088
+대전 서구 탄방동 91-10">복사</button></div></article><article class="card" style="--c:#6d28d9" data-id="143" data-cat="멕시코·인도" data-gu="유성구" data-q="리코타코퀘사디아,타코멕시코음식유성구궁동407-6멕시코·인도">
+<div class="top"><span class="tag">🌮 멕시코·인도 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>리코타코</h3><p class="menu">🌮 퀘사디아, 타코 멕시코음식</p>
+<p class="addr">대전 유성구 궁동 407-6</p>
+<div class="btns"><a class="b call" href="tel:042-822-7234">📞 042-822-7234</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B6%81%EB%8F%99%20%EB%A6%AC%EC%BD%94%ED%83%80%EC%BD%94" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B6%81%EB%8F%99%20%EB%A6%AC%EC%BD%94%ED%83%80%EC%BD%94" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="리코타코
+퀘사디아, 타코 멕시코음식
+042-822-7234
+대전 유성구 궁동 407-6">복사</button></div></article><article class="card" style="--c:#6d28d9" data-id="144" data-cat="멕시코·인도" data-gu="서구" data-q="타코갱타코,치미창가서구갈마동850멕시코·인도">
+<div class="top"><span class="tag">🌮 멕시코·인도 · 서구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>타코갱</h3><p class="menu">🌮 타코, 치미창가</p>
+<p class="addr">대전 서구 갈마동 850</p>
+<div class="btns"><a class="b call" href="tel:0507-1462-0376">📞 0507-1462-0376</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EA%B0%88%EB%A7%88%EB%8F%99%20%ED%83%80%EC%BD%94%EA%B0%B1" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EA%B0%88%EB%A7%88%EB%8F%99%20%ED%83%80%EC%BD%94%EA%B0%B1" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="타코갱
+타코, 치미창가
+0507-1462-0376
+대전 서구 갈마동 850">복사</button></div></article><article class="card" style="--c:#6d28d9" data-id="145" data-cat="멕시코·인도" data-gu="유성구" data-q="타코앤칩스타코,치미창가유성구봉명동611-52층멕시코·인도">
+<div class="top"><span class="tag">🌮 멕시코·인도 · 유성구</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>타코앤칩스</h3><p class="menu">🌮 타코, 치미창가</p>
+<p class="addr">대전 유성구 봉명동 611-5 2층</p>
+<div class="btns"><a class="b call" href="tel:042-824-2085">📞 042-824-2085</a><a class="b" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EB%B4%89%EB%AA%85%EB%8F%99%20%ED%83%80%EC%BD%94%EC%95%A4%EC%B9%A9%EC%8A%A4" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EB%B4%89%EB%AA%85%EB%8F%99%20%ED%83%80%EC%BD%94%EC%95%A4%EC%B9%A9%EC%8A%A4" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="타코앤칩스
+타코, 치미창가
+042-824-2085
+대전 유성구 봉명동 611-5 2층">복사</button></div></article><article class="card" style="--c:#334155" data-id="146" data-cat="타지역" data-gu="충남" data-q="너구리의피난처해물수제비,파전,돈까스충남금산군금성면마수리30-1타지역">
+<div class="top"><span class="tag">🚗 타지역 · 충남</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>너구리의 피난처</h3><p class="menu">🍜 해물수제비, 파전, 돈까스</p>
+<p class="addr">충남 금산군 금성면 마수리 30-1</p>
+<div class="btns"><a class="b call" href="tel:041-753-3290">📞 041-753-3290</a><a class="b" href="https://map.naver.com/p/search/%EA%B8%88%EC%82%B0%EA%B5%B0%20%EB%84%88%EA%B5%AC%EB%A6%AC%EC%9D%98%20%ED%94%BC%EB%82%9C%EC%B2%98" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EA%B8%88%EC%82%B0%EA%B5%B0%20%EB%84%88%EA%B5%AC%EB%A6%AC%EC%9D%98%20%ED%94%BC%EB%82%9C%EC%B2%98" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="너구리의 피난처
+해물수제비, 파전, 돈까스
+041-753-3290
+충남 금산군 금성면 마수리 30-1">복사</button></div></article><article class="card" style="--c:#334155" data-id="147" data-cat="타지역" data-gu="충북" data-q="경주집소고기버섯찌개충북청주시상당구서문동180-12타지역">
+<div class="top"><span class="tag">🚗 타지역 · 충북</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>경주집</h3><p class="menu">🥘 소고기버섯찌개</p>
+<p class="addr">충북 청주시 상당구 서문동 180-12</p>
+<div class="btns"><a class="b call" href="tel:043-221-6523">📞 043-221-6523</a><a class="b" href="https://map.naver.com/p/search/%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%EA%B2%BD%EC%A3%BC%EC%A7%91" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%EA%B2%BD%EC%A3%BC%EC%A7%91" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="경주집
+소고기버섯찌개
+043-221-6523
+충북 청주시 상당구 서문동 180-12">복사</button></div></article><article class="card" style="--c:#334155" data-id="148" data-cat="타지역" data-gu="충북" data-q="선희식당인삼어죽,새우튀김충북영동군양산면가선리110-3타지역">
+<div class="top"><span class="tag">🚗 타지역 · 충북</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>선희식당</h3><p class="menu">🐟 인삼어죽, 새우튀김</p>
+<p class="addr">충북 영동군 양산면 가선리 110-3</p>
+<div class="btns"><a class="b call" href="tel:043-745-9450">📞 043-745-9450</a><a class="b" href="https://map.naver.com/p/search/%EC%98%81%EB%8F%99%EA%B5%B0%20%EC%84%A0%ED%9D%AC%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EC%98%81%EB%8F%99%EA%B5%B0%20%EC%84%A0%ED%9D%AC%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="선희식당
+인삼어죽, 새우튀김
+043-745-9450
+충북 영동군 양산면 가선리 110-3">복사</button></div></article><article class="card" style="--c:#334155" data-id="149" data-cat="타지역" data-gu="충남" data-q="용강식당어죽충남금산군제원면용화리92타지역">
+<div class="top"><span class="tag">🚗 타지역 · 충남</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>용강식당</h3><p class="menu">🐟 어죽</p>
+<p class="addr">충남 금산군 제원면 용화리 92</p>
+<div class="btns"><a class="b call" href="tel:041-752-7693">📞 041-752-7693</a><a class="b" href="https://map.naver.com/p/search/%EA%B8%88%EC%82%B0%EA%B5%B0%20%EC%9A%A9%EA%B0%95%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EA%B8%88%EC%82%B0%EA%B5%B0%20%EC%9A%A9%EA%B0%95%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="용강식당
+어죽
+041-752-7693
+충남 금산군 제원면 용화리 92">복사</button></div></article><article class="card" style="--c:#334155" data-id="150" data-cat="타지역" data-gu="충남" data-q="어씨네본가장어구이충남공주시반포면마암리543-3타지역">
+<div class="top"><span class="tag">🚗 타지역 · 충남</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>어씨네본가</h3><p class="menu">🐟 장어구이</p>
+<p class="addr">충남 공주시 반포면 마암리 543-3</p>
+<div class="btns"><a class="b call" href="tel:041-852-7372">📞 041-852-7372</a><a class="b" href="https://map.naver.com/p/search/%EA%B3%B5%EC%A3%BC%EC%8B%9C%20%EC%96%B4%EC%94%A8%EB%84%A4%EB%B3%B8%EA%B0%80" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EA%B3%B5%EC%A3%BC%EC%8B%9C%20%EC%96%B4%EC%94%A8%EB%84%A4%EB%B3%B8%EA%B0%80" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="어씨네본가
+장어구이
+041-852-7372
+충남 공주시 반포면 마암리 543-3">복사</button></div></article><article class="card" style="--c:#334155" data-id="151" data-cat="타지역" data-gu="충북" data-q="동일민물식당생선국수충북영동군용산면구촌리383-1타지역">
+<div class="top"><span class="tag">🚗 타지역 · 충북</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>동일민물식당</h3><p class="menu">🍜 생선국수</p>
+<p class="addr">충북 영동군 용산면 구촌리 383-1</p>
+<div class="btns"><a class="b call" href="tel:043-742-1908">📞 043-742-1908</a><a class="b" href="https://map.naver.com/p/search/%EC%98%81%EB%8F%99%EA%B5%B0%20%EB%8F%99%EC%9D%BC%EB%AF%BC%EB%AC%BC%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EC%98%81%EB%8F%99%EA%B5%B0%20%EB%8F%99%EC%9D%BC%EB%AF%BC%EB%AC%BC%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="동일민물식당
+생선국수
+043-742-1908
+충북 영동군 용산면 구촌리 383-1">복사</button></div></article><article class="card" style="--c:#334155" data-id="152" data-cat="타지역" data-gu="충북" data-q="옥천묵집묵밥,도토리파전충북옥천군옥천읍하계리24-1타지역">
+<div class="top"><span class="tag">🚗 타지역 · 충북</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>옥천묵집</h3><p class="menu">🍚 묵밥, 도토리파전</p>
+<p class="addr">충북 옥천군 옥천읍 하계리 24-1</p>
+<div class="btns"><a class="b call" href="tel:043-732-7947">📞 043-732-7947</a><a class="b" href="https://map.naver.com/p/search/%EC%98%A5%EC%B2%9C%EA%B5%B0%20%EC%98%A5%EC%B2%9C%EB%AC%B5%EC%A7%91" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EC%98%A5%EC%B2%9C%EA%B5%B0%20%EC%98%A5%EC%B2%9C%EB%AC%B5%EC%A7%91" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="옥천묵집
+묵밥, 도토리파전
+043-732-7947
+충북 옥천군 옥천읍 하계리 24-1">복사</button></div></article><article class="card" style="--c:#334155" data-id="153" data-cat="타지역" data-gu="충북" data-q="풍미당물쫄면,꼬마김밥충북옥천군옥천읍금구리146타지역">
+<div class="top"><span class="tag">🚗 타지역 · 충북</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>풍미당</h3><p class="menu">🍜 물쫄면, 꼬마김밥</p>
+<p class="addr">충북 옥천군 옥천읍 금구리 146</p>
+<div class="btns"><a class="b call" href="tel:043-732-1827">📞 043-732-1827</a><a class="b" href="https://map.naver.com/p/search/%EC%98%A5%EC%B2%9C%EA%B5%B0%20%ED%92%8D%EB%AF%B8%EB%8B%B9" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EC%98%A5%EC%B2%9C%EA%B5%B0%20%ED%92%8D%EB%AF%B8%EB%8B%B9" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="풍미당
+물쫄면, 꼬마김밥
+043-732-1827
+충북 옥천군 옥천읍 금구리 146">복사</button></div></article><article class="card" style="--c:#334155" data-id="154" data-cat="타지역" data-gu="충남" data-q="사리골보리굴비정식충남공주시반포면봉곡리501-2타지역">
+<div class="top"><span class="tag">🚗 타지역 · 충남</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>사리골</h3><p class="menu">🍚 보리굴비정식</p>
+<p class="addr">충남 공주시 반포면 봉곡리 501-2</p>
+<div class="btns"><a class="b call" href="tel:041-856-9300">📞 041-856-9300</a><a class="b" href="https://map.naver.com/p/search/%EA%B3%B5%EC%A3%BC%EC%8B%9C%20%EC%82%AC%EB%A6%AC%EA%B3%A8" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EA%B3%B5%EC%A3%BC%EC%8B%9C%20%EC%82%AC%EB%A6%AC%EA%B3%A8" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="사리골
+보리굴비정식
+041-856-9300
+충남 공주시 반포면 봉곡리 501-2">복사</button></div></article><article class="card" style="--c:#334155" data-id="155" data-cat="타지역" data-gu="충남" data-q="엄마의식탁연잎정식충남공주시반포면봉곡리501타지역">
+<div class="top"><span class="tag">🚗 타지역 · 충남</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>엄마의 식탁</h3><p class="menu">🍚 연잎정식</p>
+<p class="addr">충남 공주시 반포면 봉곡리 501</p>
+<div class="btns"><a class="b call" href="tel:041-881-8212">📞 041-881-8212</a><a class="b" href="https://map.naver.com/p/search/%EA%B3%B5%EC%A3%BC%EC%8B%9C%20%EC%97%84%EB%A7%88%EC%9D%98%20%EC%8B%9D%ED%83%81" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EA%B3%B5%EC%A3%BC%EC%8B%9C%20%EC%97%84%EB%A7%88%EC%9D%98%20%EC%8B%9D%ED%83%81" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="엄마의 식탁
+연잎정식
+041-881-8212
+충남 공주시 반포면 봉곡리 501">복사</button></div></article><article class="card" style="--c:#334155" data-id="156" data-cat="타지역" data-gu="충북" data-q="최피디해물칼국수칼국수,해물파전충북청주시서원구남이면양촌리341-1타지역">
+<div class="top"><span class="tag">🚗 타지역 · 충북</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>최피디해물칼국수</h3><p class="menu">🍜 칼국수, 해물파전</p>
+<p class="addr">충북 청주시 서원구 남이면 양촌리341-1</p>
+<div class="btns"><a class="b call" href="tel:043-292-1677">📞 043-292-1677</a><a class="b" href="https://map.naver.com/p/search/%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%EC%B5%9C%ED%94%BC%EB%94%94%ED%95%B4%EB%AC%BC%EC%B9%BC%EA%B5%AD%EC%88%98" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%EC%B5%9C%ED%94%BC%EB%94%94%ED%95%B4%EB%AC%BC%EC%B9%BC%EA%B5%AD%EC%88%98" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="최피디해물칼국수
+칼국수, 해물파전
+043-292-1677
+충북 청주시 서원구 남이면 양촌리341-1">복사</button></div></article><article class="card" style="--c:#334155" data-id="157" data-cat="타지역" data-gu="세종" data-q="용뎅이매운탕메기매운탕세종시연동면명학리102타지역">
+<div class="top"><span class="tag">🚗 타지역 · 세종</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>용뎅이매운탕</h3><p class="menu">🐟 메기매운탕</p>
+<p class="addr">세종시 연동면 명학리 102</p>
+<div class="btns"><a class="b call" href="tel:044-864-9068">📞 044-864-9068</a><a class="b" href="https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%EC%8B%9C%20%EC%9A%A9%EB%8E%85%EC%9D%B4%EB%A7%A4%EC%9A%B4%ED%83%95" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EC%84%B8%EC%A2%85%EC%8B%9C%20%EC%9A%A9%EB%8E%85%EC%9D%B4%EB%A7%A4%EC%9A%B4%ED%83%95" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="용뎅이매운탕
+메기매운탕
+044-864-9068
+세종시 연동면 명학리 102">복사</button></div></article><article class="card" style="--c:#334155" data-id="158" data-cat="타지역" data-gu="충남" data-q="알바노카페브런치,스테이크,스파게티충남논산시가야곡면산노리232-29타지역">
+<div class="top"><span class="tag">🚗 타지역 · 충남</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>알바노 카페</h3><p class="menu">🍳 브런치, 스테이크, 스파게티</p>
+<p class="addr">충남 논산시 가야곡면 산노리 232-29</p>
+<div class="btns"><a class="b call" href="tel:0507-1487-0888">📞 0507-1487-0888</a><a class="b" href="https://map.naver.com/p/search/%EB%85%BC%EC%82%B0%EC%8B%9C%20%EC%95%8C%EB%B0%94%EB%85%B8%20%EC%B9%B4%ED%8E%98" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%85%BC%EC%82%B0%EC%8B%9C%20%EC%95%8C%EB%B0%94%EB%85%B8%20%EC%B9%B4%ED%8E%98" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="알바노 카페
+브런치, 스테이크, 스파게티
+0507-1487-0888
+충남 논산시 가야곡면 산노리 232-29">복사</button></div></article><article class="card" style="--c:#334155" data-id="159" data-cat="타지역" data-gu="충남" data-q="솥뚜껑식당메기매운탕,수제비충남공주시사곡면호계리364타지역">
+<div class="top"><span class="tag">🚗 타지역 · 충남</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>솥뚜껑식당</h3><p class="menu">🐟 메기매운탕, 수제비</p>
+<p class="addr">충남 공주시 사곡면 호계리 364</p>
+<div class="btns"><a class="b call" href="tel:041-841-7647">📞 041-841-7647</a><a class="b" href="https://map.naver.com/p/search/%EA%B3%B5%EC%A3%BC%EC%8B%9C%20%EC%86%A5%EB%9A%9C%EA%BB%91%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EA%B3%B5%EC%A3%BC%EC%8B%9C%20%EC%86%A5%EB%9A%9C%EA%BB%91%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="솥뚜껑식당
+메기매운탕, 수제비
+041-841-7647
+충남 공주시 사곡면 호계리 364">복사</button></div></article><article class="card" style="--c:#334155" data-id="160" data-cat="타지역" data-gu="충남" data-q="한양수미옥토종황칠닭,오리백숙충남예산군삽교읍목리982타지역">
+<div class="top"><span class="tag">🚗 타지역 · 충남</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>한양수미옥</h3><p class="menu">🐔 토종 황칠 닭, 오리백숙</p>
+<p class="addr">충남 예산군 삽교읍 목리 982</p>
+<div class="btns"><a class="b call" href="tel:041-337-7913">📞 041-337-7913</a><a class="b" href="https://map.naver.com/p/search/%EC%98%88%EC%82%B0%EA%B5%B0%20%ED%95%9C%EC%96%91%EC%88%98%EB%AF%B8%EC%98%A5" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EC%98%88%EC%82%B0%EA%B5%B0%20%ED%95%9C%EC%96%91%EC%88%98%EB%AF%B8%EC%98%A5" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="한양수미옥
+토종 황칠 닭, 오리백숙
+041-337-7913
+충남 예산군 삽교읍 목리 982">복사</button></div></article><article class="card" style="--c:#334155" data-id="161" data-cat="타지역" data-gu="충북" data-q="옥천올갱이올갱이해장국충북옥천군옥천읍금구리5-1타지역">
+<div class="top"><span class="tag">🚗 타지역 · 충북</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>옥천올갱이</h3><p class="menu">🐚 올갱이해장국</p>
+<p class="addr">충북 옥천군 옥천읍 금구리 5-1</p>
+<div class="btns"><a class="b call" href="tel:043-733-5919">📞 043-733-5919</a><a class="b" href="https://map.naver.com/p/search/%EC%98%A5%EC%B2%9C%EA%B5%B0%20%EC%98%A5%EC%B2%9C%EC%98%AC%EA%B0%B1%EC%9D%B4" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EC%98%A5%EC%B2%9C%EA%B5%B0%20%EC%98%A5%EC%B2%9C%EC%98%AC%EA%B0%B1%EC%9D%B4" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="옥천올갱이
+올갱이해장국
+043-733-5919
+충북 옥천군 옥천읍 금구리 5-1">복사</button></div></article><article class="card" style="--c:#334155" data-id="162" data-cat="타지역" data-gu="세종" data-q="용암골참숯통돼지갈비세종시연서면용암리176-13타지역">
+<div class="top"><span class="tag">🚗 타지역 · 세종</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>용암골</h3><p class="menu">🍖 참숯통돼지갈비</p>
+<p class="addr">세종시 연서면 용암리 176-13</p>
+<div class="btns"><a class="b call" href="tel:044-862-0600">📞 044-862-0600</a><a class="b" href="https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%EC%8B%9C%20%EC%9A%A9%EC%95%94%EA%B3%A8" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EC%84%B8%EC%A2%85%EC%8B%9C%20%EC%9A%A9%EC%95%94%EA%B3%A8" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="용암골
+참숯통돼지갈비
+044-862-0600
+세종시 연서면 용암리 176-13">복사</button></div></article><article class="card" style="--c:#334155" data-id="163" data-cat="타지역" data-gu="충남" data-q="촌집청국장,생선구이백반충남공주시반포면학봉리429-3타지역">
+<div class="top"><span class="tag">🚗 타지역 · 충남</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>촌집</h3><p class="menu">🥘 청국장, 생선구이백반</p>
+<p class="addr">충남 공주시 반포면 학봉리 429-3</p>
+<div class="btns"><a class="b call" href="tel:042-825-4110">📞 042-825-4110</a><a class="b" href="https://map.naver.com/p/search/%EA%B3%B5%EC%A3%BC%EC%8B%9C%20%EC%B4%8C%EC%A7%91" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EA%B3%B5%EC%A3%BC%EC%8B%9C%20%EC%B4%8C%EC%A7%91" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="촌집
+청국장, 생선구이백반
+042-825-4110
+충남 공주시 반포면 학봉리 429-3">복사</button></div></article><article class="card" style="--c:#334155" data-id="164" data-cat="타지역" data-gu="충북" data-q="강대박바베큐삼겹충북옥천군동이면세신리25타지역">
+<div class="top"><span class="tag">🚗 타지역 · 충북</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>강대박</h3><p class="menu">🥩 바베큐 삼겹</p>
+<p class="addr">충북 옥천군 동이면 세신리 25</p>
+<div class="btns"><a class="b call" href="tel:1588-1839">📞 1588-1839</a><a class="b" href="https://map.naver.com/p/search/%EC%98%A5%EC%B2%9C%EA%B5%B0%20%EA%B0%95%EB%8C%80%EB%B0%95" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EC%98%A5%EC%B2%9C%EA%B5%B0%20%EA%B0%95%EB%8C%80%EB%B0%95" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="강대박
+바베큐 삼겹
+1588-1839
+충북 옥천군 동이면 세신리 25">복사</button></div></article><article class="card" style="--c:#334155" data-id="165" data-cat="타지역" data-gu="충북" data-q="경진각양배추짬뽕,옛날볶음밥충북옥천군옥천읍금구리29-1타지역">
+<div class="top"><span class="tag">🚗 타지역 · 충북</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>경진각</h3><p class="menu">🍜 양배추짬뽕, 옛날볶음밥</p>
+<p class="addr">충북 옥천군 옥천읍 금구리 29-1</p>
+<div class="btns"><a class="b call" href="tel:043-731-2357">📞 043-731-2357</a><a class="b" href="https://map.naver.com/p/search/%EC%98%A5%EC%B2%9C%EA%B5%B0%20%EA%B2%BD%EC%A7%84%EA%B0%81" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EC%98%A5%EC%B2%9C%EA%B5%B0%20%EA%B2%BD%EC%A7%84%EA%B0%81" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="경진각
+양배추짬뽕, 옛날볶음밥
+043-731-2357
+충북 옥천군 옥천읍 금구리 29-1">복사</button></div></article><article class="card" style="--c:#334155" data-id="166" data-cat="타지역" data-gu="전북" data-q="천마루해물소갈비짬뽕,머루탕수육전북무주군안성면죽천리1413타지역">
+<div class="top"><span class="tag">🚗 타지역 · 전북</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>천마루</h3><p class="menu">🍜 해물소갈비짬뽕, 머루탕수육</p>
+<p class="addr">전북 무주군 안성면 죽천리 1413</p>
+<div class="btns"><a class="b call" href="tel:063-322-0433">📞 063-322-0433</a><a class="b" href="https://map.naver.com/p/search/%EB%AC%B4%EC%A3%BC%EA%B5%B0%20%EC%B2%9C%EB%A7%88%EB%A3%A8" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%AC%B4%EC%A3%BC%EA%B5%B0%20%EC%B2%9C%EB%A7%88%EB%A3%A8" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="천마루
+해물소갈비짬뽕, 머루탕수육
+063-322-0433
+전북 무주군 안성면 죽천리 1413">복사</button></div></article><article class="card" style="--c:#334155" data-id="167" data-cat="타지역" data-gu="세종" data-q="충남순대순대국밥세종시금남면용포로97-11타지역">
+<div class="top"><span class="tag">🚗 타지역 · 세종</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>충남순대</h3><p class="menu">🍚 순대국밥</p>
+<p class="addr">세종시 금남면 용포로 97-11</p>
+<div class="btns"><a class="b call" href="tel:044-862-0355">📞 044-862-0355</a><a class="b" href="https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%EC%8B%9C%20%EC%B6%A9%EB%82%A8%EC%88%9C%EB%8C%80" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EC%84%B8%EC%A2%85%EC%8B%9C%20%EC%B6%A9%EB%82%A8%EC%88%9C%EB%8C%80" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="충남순대
+순대국밥
+044-862-0355
+세종시 금남면 용포로 97-11">복사</button></div></article><article class="card" style="--c:#334155" data-id="168" data-cat="타지역" data-gu="세종" data-q="햇님가든솥뚜껑묵은지토종닭볶음탕세종시연기면조뱅이길24-17타지역">
+<div class="top"><span class="tag">🚗 타지역 · 세종</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>햇님가든</h3><p class="menu">🐔 솥뚜껑묵은지토종닭볶음탕</p>
+<p class="addr">세종시 연기면 조뱅이길 24-17</p>
+<div class="btns"><a class="b call" href="tel:044-862-1717">📞 044-862-1717</a><a class="b" href="https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%EC%8B%9C%20%ED%96%87%EB%8B%98%EA%B0%80%EB%93%A0" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EC%84%B8%EC%A2%85%EC%8B%9C%20%ED%96%87%EB%8B%98%EA%B0%80%EB%93%A0" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="햇님가든
+솥뚜껑묵은지토종닭볶음탕
+044-862-1717
+세종시 연기면 조뱅이길 24-17">복사</button></div></article><article class="card" style="--c:#334155" data-id="169" data-cat="타지역" data-gu="전북" data-q="화덕쿡화덕피자임실군성수면도인리689타지역">
+<div class="top"><span class="tag">🚗 타지역 · 전북</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>화덕쿡</h3><p class="menu">🍕 화덕피자</p>
+<p class="addr">임실군 성수면 도인리 689</p>
+<div class="btns"><a class="b call" href="tel:063-644-8287">📞 063-644-8287</a><a class="b" href="https://map.naver.com/p/search/%EC%9E%84%EC%8B%A4%EA%B5%B0%20%ED%99%94%EB%8D%95%EC%BF%A1" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EC%9E%84%EC%8B%A4%EA%B5%B0%20%ED%99%94%EB%8D%95%EC%BF%A1" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="화덕쿡
+화덕피자
+063-644-8287
+임실군 성수면 도인리 689">복사</button></div></article><article class="card" style="--c:#334155" data-id="170" data-cat="타지역" data-gu="충북" data-q="청양식당생선국수,도리뱅뱅충북옥천군청산면지전길47-7타지역">
+<div class="top"><span class="tag">🚗 타지역 · 충북</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>청양식당</h3><p class="menu">🍜 생선국수, 도리뱅뱅</p>
+<p class="addr">충북 옥천군 청산면 지전길47-7</p>
+<div class="btns"><a class="b call" href="tel:043-732-8163">📞 043-732-8163</a><a class="b" href="https://map.naver.com/p/search/%EC%98%A5%EC%B2%9C%EA%B5%B0%20%EC%B2%AD%EC%96%91%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EC%98%A5%EC%B2%9C%EA%B5%B0%20%EC%B2%AD%EC%96%91%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="청양식당
+생선국수, 도리뱅뱅
+043-732-8163
+충북 옥천군 청산면 지전길47-7">복사</button></div></article><article class="card" style="--c:#334155" data-id="171" data-cat="타지역" data-gu="충남" data-q="논산옥소갈비찜,한우불고기충남논산시은진면방축리82-5타지역">
+<div class="top"><span class="tag">🚗 타지역 · 충남</span><button class="fav" aria-label="찜하기" aria-pressed="false">♡</button></div>
+<h3>논산옥</h3><p class="menu">🥘 소갈비찜, 한우불고기</p>
+<p class="addr">충남 논산시 은진면 방축리82-5</p>
+<div class="btns"><a class="b call" href="tel:0507-1424-4268">📞 0507-1424-4268</a><a class="b" href="https://map.naver.com/p/search/%EB%85%BC%EC%82%B0%EC%8B%9C%20%EB%85%BC%EC%82%B0%EC%98%A5" target="_blank" rel="noopener">네이버지도</a><a class="b" href="https://map.kakao.com/link/search/%EB%85%BC%EC%82%B0%EC%8B%9C%20%EB%85%BC%EC%82%B0%EC%98%A5" target="_blank" rel="noopener">카카오맵</a><button class="b copy" data-t="논산옥
+소갈비찜, 한우불고기
+0507-1424-4268
+충남 논산시 은진면 방축리82-5">복사</button></div></article></div><p id="empty" hidden>조건에 맞는 곳이 없어요.</p></main>
+<footer>누구나 자유롭게 보고 공유할 수 있는 자료입니다. 2026년 11월 정리 기준이며, 방문 전 영업 여부와 전화번호를 확인해 주세요.</footer>
+<script>
+const $=s=>document.querySelector(s);
+if(location.protocol.startsWith('http')){const b=$('#share');b.hidden=false;b.onclick=()=>{const u=location.href.split('#')[0],copy=()=>(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>b.textContent='주소 복사됨 ✓').catch(()=>prompt('주소를 복사해 카톡에 붙여넣으세요',u));navigator.share?navigator.share({title:document.title,url:u}).catch(e=>{if(e.name!=='AbortError')copy()}):copy()}}
+const all=[...document.querySelectorAll('.card')],f={cat:'',gu:''};
+let favs=new Set(),onlyF=false,pick=null;
+try{favs=new Set(JSON.parse(localStorage.getItem('matjip-fav')||'[]'))}catch(e){}
+function paint(c){const on=favs.has(c.dataset.id),b=c.querySelector('.fav');b.textContent=on?'♥':'♡';b.setAttribute('aria-pressed',on)}
+function run(){const q=$('#s').value.toLowerCase().replace(/\s/g,'');let n=0;
+all.forEach(c=>{const d=c.dataset,ok=pick?c===pick:(!f.cat||d.cat===f.cat)&&(!f.gu||d.gu===f.gu)&&d.q.includes(q)&&(!onlyF||favs.has(c.dataset.id));c.hidden=!ok;if(ok)n++});
+$('#n').textContent=pick?'추천 1곳 (조건을 누르면 해제)':n+'곳';$('#empty').hidden=n>0}
+$('#s').oninput=()=>{pick=null;run()};
+document.querySelectorAll('.chips').forEach(g=>g.onclick=e=>{const b=e.target.closest('button');if(!b)return;f[g.dataset.key]=b.dataset.v;g.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));pick=null;run()});
+$('#onlyfav').onclick=e=>{onlyF=!onlyF;e.target.classList.toggle('on',onlyF);pick=null;run()};
+$('#rand').onclick=()=>{const prev=pick;pick=null;run();const v=all.filter(c=>!c.hidden&&c!==prev);pick=v.length?v[Math.random()*v.length|0]:prev;run()};
+all.forEach(c=>{paint(c);c.querySelector('.fav').onclick=()=>{const k=c.dataset.id;favs.has(k)?favs.delete(k):favs.add(k);try{localStorage.setItem('matjip-fav',JSON.stringify([...favs]))}catch(e){}paint(c);run()};
+c.querySelector('.copy').onclick=e=>{const b=e.target;(navigator.clipboard?navigator.clipboard.writeText(b.dataset.t):Promise.reject()).then(()=>b.textContent='복사됨 ✓').catch(()=>prompt('길게 눌러 복사하세요',b.dataset.t))}});
+</script></body></html>
